@@ -172,3 +172,20 @@ body.product-drone { --accent: #91b3ff; --accent-2: #c5d7ff; --accent-ink: #0a17
 .product-drone .drone-reading-card .text-link { flex: 0 0 auto; margin: 0; }
 .studio-v3-actions .studio-drone-guide { flex-basis: 100%; color: var(--accent); font-size: 13px; line-height: 1.6; text-underline-offset: 4px; }
 @media (max-width: 720px) { .drone-reading-card { align-items: flex-start; flex-direction: column; padding: 24px; } }
+
+/* Organic discovery: clear prices, a useful guide and voluntary sharing. */
+.drone-price-period { font-size: 1rem; font-weight: 500; letter-spacing: 0; white-space: nowrap; }
+.product-drone .drone-year-price { margin-top: -4px; font-size: 1rem; }
+.drone-guide-link { margin: 32px 0 0; line-height: 1.7; }
+.drone-guide-link a,.drone-note li a,.drone-share a { color: var(--accent); text-underline-offset: 4px; }
+.drone-share-panel { display: grid; grid-template-columns: 1.2fr 1fr; gap: 36px; padding: 36px; border: 1px solid #2b3b51; border-radius: 18px; background: #121b29; align-items: center; }
+.drone-share h2 { font-size: clamp(28px, 3.5vw, 40px); line-height: 1.2; }
+.drone-share p { font-size: 1rem; line-height: 1.7; color: #bdc8d7; }
+.drone-share button { font: inherit; cursor: pointer; }
+.drone-share button:focus-visible { outline: 3px solid #b6caff; outline-offset: 5px; }
+.drone-share-action a { overflow-wrap: anywhere; }
+.drone-copy-status { min-height: 1.7em; }
+@media (max-width: 600px) { .drone-share-panel { grid-template-columns: 1fr; padding: 24px; gap: 12px; } }
+
+/* Show the existing map example without the superseded trial banner. */
+.drone-map-crop img { margin-top: -24.25%; }
