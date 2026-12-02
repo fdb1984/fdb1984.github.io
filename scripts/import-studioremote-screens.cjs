@@ -43,7 +43,7 @@ for(const lang of languages) {
     assert.equal(bytes.subarray(0,8).toString('hex'),'89504e470d0a1a0a',name);
     assert.equal(bytes.readUInt32BE(16),capture.width,name);
     assert.equal(bytes.readUInt32BE(20),capture.height,name);
-    copies.push({bytes,file:lang==='nl'?alias:`${lang}/${alias}`,language:lang,width:capture.width,height:capture.height,sha256:digest,storeEligible:capture.storeEligible,description:capture.description});
+    copies.push({bytes,file:lang==='nl'?alias:`${lang}/${alias}`,language:lang,sourceFile:`${lang}/${name}`,width:capture.width,height:capture.height,logicalWidth:capture.logicalWidth,logicalHeight:capture.logicalHeight,rasterScale:capture.rasterScale,nativeDpi:capture.nativeDpi,sha256:digest,storeEligible:capture.storeEligible,description:capture.description});
   }
 }
 // All inputs are approved before the first website file is changed.

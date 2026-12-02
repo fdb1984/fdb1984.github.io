@@ -8,7 +8,7 @@ const categories = [...new Set(articles.map(article => article.category))];
 const privacy = JSON.parse(fs.readFileSync(path.join(dir, 'content/privacy.json'), 'utf8'));
 const origin = 'https://debruinstudio.nl';
 const base = '/studioremote/';
-const email = 'support@studioremote.nl';
+const email = 'info@debruinstudio.nl';
 const localized = require('./studioremote-locales.cjs');
 const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function save(route, title, description, body, extra = '', language = 'nl', pageKey = route) {
