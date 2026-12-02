@@ -17,6 +17,10 @@
   --nav-height: 72px;
 }
 
+.studio-v3-remote{background:radial-gradient(ellipse at 70% 100%,#123b5f 0,transparent 65%),#0b1118}
+.studio-remote-art{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:35px;color:#d4eaff;font-size:1.75rem;font-weight:650;letter-spacing:-.03em}
+.studio-remote-art img{width:clamp(100px,18vw,220px);height:auto;filter:drop-shadow(0 20px 35px #061625)}
+
 * {
   box-sizing: border-box;
 }

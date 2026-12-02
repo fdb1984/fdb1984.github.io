@@ -1,0 +1,847 @@
+{
+  "articles": [
+    {
+      "slug": "eerste-bibliotheek",
+      "category": "Aan de slag",
+      "title": "Je eerste bibliotheek maken",
+      "summary": "Begin met je eigen verzameling of kies meteen hoe je wilt samenwerken.",
+      "sections": [
+        {
+          "title": "Wat is een bibliotheek?",
+          "paragraphs": [
+            "Je bewaart verbindingen per site. Binnen een site kun je servers, websites, notities en mappen ordenen. Je persoonlijke aanmeldaccounts staan los van de gegevens die je met collega’s deelt."
+          ],
+          "steps": [],
+          "bullets": []
+        },
+        {
+          "title": "Een verzameling aanmaken",
+          "paragraphs": [],
+          "steps": [
+            "Open Bestand → Bibliotheek… of klik op Bibliotheek in het menu met meer opties.",
+            "Kies Nieuwe bibliotheek…, vul een herkenbare naam in en kies het gebruik.",
+            "Kies Alleen voor mij voor persoonlijk gebruik, Samenwerken via een gedeelde map voor een gesynchroniseerde bedrijfsmap, of Samenwerken via iCloud voor een gedeelde Mac-site.",
+            "Volg de gekozen inrichting. Bij samenwerken wordt de nieuwe naam pas vastgelegd bij de definitieve bevestiging.",
+            "Voeg een verbinding toe met Nieuwe verbinding… of gebruik Importeer verbindingen…."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "De app persoonlijk instellen",
+          "paragraphs": [
+            "Onder Instellingen → Algemeen → Taal kies je Systeemtaal, Nederlands, English, Français of Deutsch. Start de app opnieuw om een andere taal te gebruiken; sluit je sessies eerst normaal af. Niet-ondersteunde systeemtalen vallen terug op Engels.",
+            "De Mac-versie is bedoeld voor macOS 14 of nieuwer op een Mac met Apple-chip. Controleer daarnaast de vereisten van de versie die je installeert."
+          ],
+          "steps": [],
+          "bullets": []
+        },
+        {
+          "title": "Een onderbroken inrichting",
+          "paragraphs": [
+            "Blijft een bevestigde inrichting halverwege staan? Open Bibliotheek en kijk bij Verder met je bibliotheek. Dat aanbod blijft in hetzelfde appvenster beschikbaar. Na een herstart open je de bestaande gedeelde map of beheer je de site die al is opgeslagen. Maak dezelfde gedeelde bibliotheek niet opnieuw aan."
+          ],
+          "steps": [],
+          "bullets": []
+        }
+      ]
+    },
+    {
+      "slug": "gedeelde-map-maken",
+      "category": "Samenwerken",
+      "title": "Een gedeelde bibliotheekmap maken",
+      "summary": "Gebruik een bedrijfsmap die al via OneDrive of een andere bestandsdienst wordt gesynchroniseerd.",
+      "sections": [
+        {
+          "title": "Vooraf regelen",
+          "paragraphs": [
+            "Studio Remote gebruikt de map die je in Finder selecteert. Je hebt hiervoor geen afzonderlijke Microsoft-appmachtiging of Graph-aanmelding in Studio Remote nodig. De organisatie regelt toegang tot de map en de bestandsdienst."
+          ],
+          "steps": [],
+          "bullets": [
+            "Kies bij voorkeur een door het team beheerde locatie, zodat het beheer niet van één persoonlijk account afhangt.",
+            "Zorg dat alle deelnemers dezelfde volledige map kunnen lezen en schrijven.",
+            "Laat de map en bestanden lokaal beschikbaar maken door de synchronisatiedienst.",
+            "Kies een sterk, uniek bibliotheekwachtwoord van minimaal 16 tekens. Deel dat alleen met bevoegde deelnemers, via een afzonderlijk veilig kanaal."
+          ]
+        },
+        {
+          "title": "Een nieuwe mapbibliotheek",
+          "paragraphs": [],
+          "steps": [
+            "Open Bibliotheek → Nieuwe bibliotheek….",
+            "Geef de verzameling een naam en kies Samenwerken via een gedeelde map.",
+            "Kies de bestaande gesynchroniseerde map in Finder.",
+            "Vul het bibliotheekwachtwoord tweemaal in en bevestig dat deze bibliotheek één keer wordt aangemaakt.",
+            "Kies desgewenst Op deze Mac automatisch openen via veilige opslag.",
+            "Kies Controleren, beoordeel de samenvatting en bevestig met Bibliotheek maken.",
+            "Wacht totdat de synchronisatiedienst de nieuwe bestanden heeft verstuurd voordat een collega dezelfde map opent."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Waarom blijft Controleren grijs?",
+          "paragraphs": [
+            "Controleer de melding onder de invoervelden. Er moet een map gekozen zijn, de naam moet zijn ingevuld, beide wachtwoorden moeten gelijk zijn en minimaal 16 tekens bevatten. Ook de bevestiging voor een nieuwe bibliotheek moet zijn aangevinkt."
+          ],
+          "steps": [],
+          "bullets": []
+        },
+        {
+          "title": "Wat staat er in de map?",
+          "paragraphs": [
+            "De servergegevens staan in versleutelde revisiebestanden. Het herkenningsbestand StudioRemote.srlibrary bevat de bibliotheeknaam en vaste identiteit; die twee gegevens zijn niet geheim. Een geslaagde lokale controle bevestigt dat de bestanden lokaal zijn geschreven en teruggelezen. OneDrive bevestigt afzonderlijk de levering aan anderen."
+          ],
+          "steps": [],
+          "bullets": []
+        }
+      ]
+    },
+    {
+      "slug": "gedeelde-map-openen",
+      "category": "Samenwerken",
+      "title": "Een bestaande gedeelde map openen",
+      "summary": "Open de bibliotheek die er al is en koppel je eigen serveraccounts.",
+      "sections": [
+        {
+          "title": "Openen als nieuwe deelnemer",
+          "paragraphs": [],
+          "steps": [
+            "Zorg dat de gedeelde map in Finder beschikbaar is en de synchronisatie klaar is.",
+            "Open Bibliotheek → Bestaande bibliotheek openen….",
+            "Kies Een gedeelde map openen… en selecteer dezelfde gesynchroniseerde map als de andere deelnemers.",
+            "Voer het bibliotheekwachtwoord in. Kies de optie voor automatisch openen alleen op je eigen beheerde Mac.",
+            "Kies Controleren en daarna Bibliotheek openen.",
+            "Stel Mijn standaardaccount in met je eigen gegevens. Een bibliotheekwachtwoord is iets anders dan een Windows-serverwachtwoord."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Je had dezelfde site al via iCloud",
+          "paragraphs": [
+            "Begin vanuit die bestaande site met Delen en synchroniseren… → Via een gedeelde map…. Selecteer de bestaande mapbibliotheek. Daarmee kan de app je eigen lokale accountkoppelingen meenemen. Je hoeft geen tweede nieuwe bibliotheek in dezelfde map te maken."
+          ],
+          "steps": [],
+          "bullets": []
+        },
+        {
+          "title": "Bij een volgende start",
+          "paragraphs": [
+            "Met Op deze Mac automatisch openen via veilige opslag bewaart de app de mapmachtiging en het bibliotheekwachtwoord in beveiligde lokale opslag. Is de map verplaatst of de toestemming ongeldig, kies de locatie opnieuw via Finder. De app hoort een ontbrekende sleutel of onbereikbare map niet met een nieuwe lege bibliotheek te vervangen."
+          ],
+          "steps": [],
+          "bullets": []
+        },
+        {
+          "title": "Er ontbreken bestanden",
+          "paragraphs": [
+            "Laat de synchronisatiedienst eerst alle bestanden ophalen. Alleen StudioRemote.srlibrary kopiëren is onvoldoende: de volledige map met revisies is nodig. Verwijder geen bestanden om een fout over onvolledige geschiedenis te omzeilen."
+          ],
+          "steps": [],
+          "bullets": []
+        }
+      ]
+    },
+    {
+      "slug": "icloud-delen",
+      "category": "Samenwerken",
+      "title": "Een site via iCloud delen",
+      "summary": "Nodig mensen met een Mac uit en beheer hun toegang via het Apple-deelvenster.",
+      "sections": [
+        {
+          "title": "Een site delen",
+          "paragraphs": [],
+          "steps": [
+            "Open Bibliotheek → Delen en synchroniseren….",
+            "Kies de juiste site en daarna Via iCloud….",
+            "Bewaar de site in iCloud als deze nog niet is gekoppeld.",
+            "Open Collega uitnodigen… en kies in het Apple-deelvenster met wie je deelt.",
+            "Stel de gewenste leesrechten of lees- en schrijfrechten in.",
+            "Schakel automatisch bijwerken in als je wijzigingen wilt ontvangen terwijl Studio Remote open is."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Een uitnodiging openen",
+          "paragraphs": [
+            "Open de ontvangen uitnodiging of kies Bibliotheek → Bestaande bibliotheek openen… → Een iCloud-uitnodiging openen…. Bevestig het toevoegen van de site en stel daarna je eigen standaardaccount in. Een aparte lege standaardbibliotheek hoef je niet eerst zelf op te zetten."
+          ],
+          "steps": [],
+          "bullets": []
+        },
+        {
+          "title": "Deelnemers en rechten beheren",
+          "paragraphs": [
+            "Gebruik iCloud-deling beheren… om het Apple-deelvenster te openen. Daar beheert de eigenaar deelnemers en toegangsrechten. Alleen het doorsturen van een link geeft geen vrije toegang aan iedereen."
+          ],
+          "steps": [],
+          "bullets": []
+        },
+        {
+          "title": "Eigenaarschap en overdracht",
+          "paragraphs": [
+            "Een iCloud-deling blijft onder het Apple-account van de eigenaar staan. Studio Remote kan dat eigenaarschap niet simpelweg op een collega zetten. Kies voor langdurige bedrijfssamenwerking een door de organisatie beheerde gedeelde map en zet de site daarheen over voordat de eigenaar vertrekt.",
+            "De iCloud-deling verstuurt geen opgeslagen wachtwoorden, persoonlijke accountkoppelingen, lokale mapmachtigingen of certificaatkeuzes. Plaats zulke geheimen ook niet zelf in notities."
+          ],
+          "steps": [],
+          "bullets": []
+        }
+      ]
+    },
+    {
+      "slug": "overzetten-en-archiveren",
+      "category": "Samenwerken",
+      "title": "Van iCloud naar een gedeelde bedrijfsmap",
+      "summary": "Neem servers en mappen mee en houd je eigen aanmeldaccounts persoonlijk gekoppeld.",
+      "sections": [
+        {
+          "title": "De overstap voorbereiden",
+          "paragraphs": [
+            "Laat eerst de iCloud-site bijwerken. Zorg dat je de gekozen bedrijfsmap mag gebruiken en maak een organisatieback-up volgens jullie beleid. Gebruik de volledige overzetfunctie in de app; kopieer geen losse lokale catalogusbestanden."
+          ],
+          "steps": [],
+          "bullets": []
+        },
+        {
+          "title": "Overzetten",
+          "paragraphs": [],
+          "steps": [
+            "Selecteer je bestaande site.",
+            "Open Delen en synchroniseren… en kies Via een gedeelde map…; dezelfde route is te openen via het contextmenu van de site.",
+            "Kies de bestaande gesynchroniseerde bedrijfsmap. Maak de bibliotheek alleen aan als deze nog niet bestaat.",
+            "Controleer de naam, inhoud en accountkoppelingen in de samenvatting.",
+            "Bevestig de publicatie en afronding. Laat de synchronisatiedienst de bestanden bezorgen.",
+            "Laat iedere collega de bestaande map openen en zijn of haar eigen standaardaccount instellen. Wie de iCloud-site al had, begint vanuit die bestaande site om de eigen koppelingen mee te nemen."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Waarom zie ik de oude site nog?",
+          "paragraphs": [
+            "Na een geslaagde overstap kan de oorspronkelijke site lokaal worden gearchiveerd. Open Gearchiveerde sites om de oude sites op naam te bekijken. Archiveren verbergt de oude lokale bron en wist haar inhoud niet.",
+            "Kies Terugzetten om een site weer zichtbaar te maken. Wil je de oude lokale kopie opruimen, kies Verwijderen…, controleer de bevestiging en kies Van deze Mac verwijderen. Sluit eventuele sessies van die bron eerst."
+          ],
+          "steps": [],
+          "bullets": []
+        },
+        {
+          "title": "Lokaal verwijderen stopt de oude deling niet",
+          "paragraphs": [
+            "Het verwijderen van de oude site op je Mac trekt de oude iCloud-uitnodigingen niet automatisch in. De eigenaar kan de oude iCloud-deling afzonderlijk stoppen via iCloud-deling beheren…. Controleer eerst dat de nieuwe gedeelde bibliotheek volledig werkt voor alle deelnemers."
+          ],
+          "steps": [],
+          "bullets": []
+        }
+      ]
+    },
+    {
+      "slug": "synchronisatie-en-conflicten",
+      "category": "Samenwerken",
+      "title": "Automatisch synchroniseren en gelijktijdige wijzigingen",
+      "summary": "Onafhankelijke aanpassingen kunnen samenkomen; echte botsingen vragen om beoordeling.",
+      "sections": [
+        {
+          "title": "Automatisch bijwerken",
+          "paragraphs": [
+            "Open het beheer van de gekoppelde gedeelde map. Wijzigingen automatisch ophalen regelt het ontvangen; Mijn wijzigingen delen regelt het publiceren. Nu bijwerken vraagt een afzonderlijke controle aan. Houd Studio Remote en de synchronisatiedienst actief.",
+            "Studio Remote verwerkt revisies zodra die lokaal beschikbaar zijn. OneDrive bepaalt wanneer bestanden bij andere deelnemers aankomen. Dit is geen directe aanwezigheid of garantie dat een wijziging onmiddellijk op alle Macs zichtbaar is."
+          ],
+          "steps": [],
+          "bullets": []
+        },
+        {
+          "title": "Wat gebeurt er als we beiden werken?",
+          "paragraphs": [
+            "Voegt de één een label toe en past de ander een andere notitie aan, dan kunnen die onafhankelijke wijzigingen worden samengevoegd. Wordt dezelfde informatie verschillend aangepast, dan vraagt de app om een keuze. Er wordt niet alleen op computertijd beslist welke versie wint."
+          ],
+          "steps": [],
+          "bullets": []
+        },
+        {
+          "title": "Een conflict beoordelen",
+          "paragraphs": [],
+          "steps": [
+            "Open de melding van de betrokken bibliotheek. Bij meerdere bibliotheken kies je eerst de juiste.",
+            "Kies Versies beoordelen… en vergelijk de betrokken inhoud.",
+            "Kies bewust de gewenste versie en bevestig het publiceren.",
+            "Laat de synchronisatiedienst de nieuwe revisie bezorgen. Andere deelnemers ontvangen de oplossing via de gewone automatische controle."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Als niets binnenkomt",
+          "paragraphs": [],
+          "steps": [],
+          "bullets": [
+            "Controleer dat iedereen dezelfde bibliotheekmap heeft geopend, met hetzelfde herkenningsbestand en alle revisies.",
+            "Controleer OneDrive op pauze, aanmeldproblemen, downloads of synchronisatiefouten.",
+            "Bekijk in Studio Remote of automatisch ophalen en publiceren ingeschakeld zijn.",
+            "Lees de bibliotheekspecifieke melding. Een conflict of ontbrekende geschiedenis wordt niet opgelost door opnieuw een lege bibliotheek aan te maken.",
+            "Laat alle deelnemers een recente, onderling compatibele appversie gebruiken."
+          ]
+        },
+        {
+          "title": "Geschiedenis bewaren",
+          "paragraphs": [
+            "De gedeelde geschiedenis is begrensd. Bij een melding over de limiet stopt verdere synchronisatie terwijl bestaande revisies en lokale wijzigingen behouden blijven. Verwijder geen revisiebestanden om ruimte vrij te maken; laat de concrete melding onderzoeken en houd een volledige beheerde back-up."
+          ],
+          "steps": [],
+          "bullets": []
+        }
+      ]
+    },
+    {
+      "slug": "persoonlijke-accounts",
+      "category": "Accounts en beveiliging",
+      "title": "Je eigen standaardaccount instellen",
+      "summary": "Deel de serverlijst, terwijl iedere deelnemer zijn eigen Windows-account gebruikt.",
+      "sections": [
+        {
+          "title": "Standaardaccount per site",
+          "paragraphs": [],
+          "steps": [
+            "Open Instellingen → Verbindingen → Mijn standaardaccount…. Je kunt ook met rechts op de site klikken en Mijn standaardaccount… kiezen.",
+            "Kies de betreffende site.",
+            "Vul je eigen gebruikersnaam, eventueel Windows-accountdomein en wachtwoord in, of kies een bestaand persoonlijk profiel.",
+            "Controleer de bestemming van het account voordat je bewaart.",
+            "Wil je verbindingen die nog om een account vragen aan dit standaardaccount koppelen? Gebruik daarvoor de expliciete keuze in dit venster. Apart gekoppelde accounts worden behouden."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Wat gaat naar collega’s?",
+          "paragraphs": [
+            "Opgeslagen wachtwoorden, persoonlijke accountprofielen en hun koppelingen gaan niet mee in de gedeelde revisies. Nieuwe gedeelde inhoud bevat ook geen aanmeldgebruikersnaam of accountdomein. Oudere hints uit een gedeeld bestand worden niet als jouw eigen account overgenomen.",
+            "Notities, servernamen en websiteadressen zijn wel gedeelde inhoud. Zet daar nooit wachtwoorden, toegangstokens of herstelcodes in."
+          ],
+          "steps": [],
+          "bullets": []
+        },
+        {
+          "title": "Apple Wachtwoorden en de sleutelhanger",
+          "paragraphs": [
+            "Studio Remote bewaart eigen lokale geheimen via de beveiligde opslag van macOS. Waar het native aanmeldvenster AutoFill aanbiedt, kun je daar zelf een account selecteren. Dit maakt geen blijvende livekoppeling met een willekeurig item in Apple Wachtwoorden: latere wijzigingen in Apple Wachtwoorden worden niet vanzelf in een opgeslagen profiel aangepast."
+          ],
+          "steps": [],
+          "bullets": []
+        },
+        {
+          "title": "Twee verschillende domeinen",
+          "paragraphs": [
+            "Het Windows-accountdomein hoort bij je aanmelding. Standaard serverdomein is een persoonlijke DNS-aanvulling voor korte serveradressen. Je kunt beide nodig hebben, maar het zijn verschillende instellingen."
+          ],
+          "steps": [],
+          "bullets": []
+        },
+        {
+          "title": "Een sleutelhangerverzoek lukt niet",
+          "paragraphs": [
+            "Voer een Mac- of sleutelhangerwachtwoord uitsluitend in het macOS-systeemvenster in. Stuur het nooit aan support. Blijft de toegang mislukken, annuleer en bewaar de precieze foutmelding. Reset of verwijder geen sleutelhanger of versleutelde appbestanden om het probleem te omzeilen; daarbij kun je gegevens verliezen."
+          ],
+          "steps": [],
+          "bullets": []
+        }
+      ]
+    },
+    {
+      "slug": "rdm-rdp-import",
+      "category": "Verbindingen beheren",
+      "title": "Importeren uit Remote Desktop Manager of RDP-bestanden",
+      "summary": "Neem ondersteunde verbindingsgegevens en mappaden mee, met controle vóór bewaren.",
+      "sections": [
+        {
+          "title": "De export kiezen",
+          "paragraphs": [
+            "Gebruik Bestand → Importeer verbindingen… en selecteer één of meer ondersteunde bestanden. CSV, TSV, plaintext RDM/XML en .rdp-bestanden worden ondersteund binnen de geïmplementeerde veldmapping. Wachtwoorden en versleutelde credentialmaterialen worden niet geïmporteerd.",
+            "Is de RDM-CSV verpakt in een beveiligde ZIP? Pak die eerst zelf lokaal uit en selecteer de CSV. Schakel geen productiecredentials in een onversleutelde export in om deze importer te gebruiken."
+          ],
+          "steps": [],
+          "bullets": []
+        },
+        {
+          "title": "Mappen en namen",
+          "paragraphs": [
+            "Het RDM-veld Group bepaalt het mappad. Bijvoorbeeld Application Servers\\Test wordt een map Application Servers met daaronder Test. Slash en backslash gelden als mapscheiding. De gekozen site wordt de bovenliggende omgeving.",
+            "Technische namen worden als korte hoofdletternaam getoond wanneer de naam overeenkomt met het serveradres of ontbreekt. Een betekenisvolle eigen naam blijft behouden. Het volledige verbindingsadres verandert daardoor niet."
+          ],
+          "steps": [],
+          "bullets": []
+        },
+        {
+          "title": "De preview beoordelen",
+          "paragraphs": [],
+          "steps": [
+            "Kies de doelsite en de bestanden.",
+            "Controleer nieuwe, al aanwezige en overgeslagen verbindingen.",
+            "Controleer host, poort, map en de RD Gateway-keuze.",
+            "Beoordeel iedere waarschuwing. Kies een expliciete gateway of directe route alleen als je weet welke verbinding bedoeld is.",
+            "Bevestig de import en stel daarna je persoonlijke accounts in."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Opnieuw importeren zonder onnodige dubbelen",
+          "paragraphs": [
+            "Al aanwezige verbindingen worden overgeslagen; de import wist of overschrijft hun bestaande notities, namen, labels of accountkeuze niet. De vergelijking houdt onder meer rekening met site, map, adres, poort, accountvelden en gateway. Dezelfde server in een andere map kan dus bewust een apart item blijven.",
+            "Met een ingesteld Standaard serverdomein kan een korte hostnaam dezelfde bestemming zijn als het bijbehorende volledige adres. Zonder zo’n domein raadt de app die overeenkomst niet. Een import is geen algemene metadata-update van bestaande items."
+          ],
+          "steps": [],
+          "bullets": []
+        },
+        {
+          "title": "Een gatewaywaarschuwing",
+          "paragraphs": [
+            "Een onduidelijke of niet-ondersteunde gatewayinstelling wordt niet stil vervangen door directe RDP. Controleer de export of kies in de import bewust de juiste route. Bij onbekende overerving vanuit een RDM-map kan handmatige controle nodig blijven. Niet ieder RDM-entrytype of iedere exportvariant wordt overgenomen."
+          ],
+          "steps": [],
+          "bullets": []
+        }
+      ]
+    },
+    {
+      "slug": "mappen-labels-bulk",
+      "category": "Verbindingen beheren",
+      "title": "Ordenen en meerdere servers tegelijk aanpassen",
+      "summary": "Gebruik mappen, labels en bulkacties zonder iedere verbinding afzonderlijk te openen.",
+      "sections": [
+        {
+          "title": "Selecteren en aanpassen",
+          "paragraphs": [
+            "Selecteer meerdere regels met Command of Shift. De selectiebalk toont Labels en Acties. Rechtermuisklik op een geselecteerde regel houdt de selectie vast. Een klik met rechts op een andere regel richt het menu op die ene verbinding."
+          ],
+          "steps": [],
+          "bullets": [
+            "Verbind de geselecteerde servers in afzonderlijke sessietabs.",
+            "Verplaats verbindingen naar een map binnen hun eigen site.",
+            "Voeg labels toe of wijzig favorieten voor de selectie.",
+            "Schoon technische servernamen op met een voorbeeld vóór bevestiging.",
+            "Verwijder een selectie pas na controle van aantallen en verbindingen. Dit verwijdert verbindingsrecords, geen Windows-servers."
+          ]
+        },
+        {
+          "title": "Zoek en vervang",
+          "paragraphs": [],
+          "steps": [
+            "Selecteer de verbindingen die je wilt aanpassen.",
+            "Open Acties en kies de zoek-en-vervangactie.",
+            "Kies Naam of Serveradres.",
+            "Vul gewone zoektekst en vervangtekst in. Een lege vervangtekst verwijdert de gevonden tekst.",
+            "Controleer het voorbeeld en bevestig alleen als de volledige selectie klopt."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Naam en adres blijven afzonderlijk",
+          "paragraphs": [
+            "Een aangepaste naam verandert de serverbestemming niet. Een gewijzigd serveradres gaat pas bij een nieuwe of opnieuw gestarte verbinding naar de nieuwe bestemming. Reeds geopende sessies behouden hun oorspronkelijke bestemming. Ongeldige voorstellen blokkeren de bulkactie."
+          ],
+          "steps": [],
+          "bullets": []
+        },
+        {
+          "title": "Dupliceren",
+          "paragraphs": [
+            "Klik met rechts op een verbinding en kies Dupliceren…. De editor opent met een kopie. Annuleren bewaart niets. Controleer in de kopie het adres, de map en persoonlijke accountkeuze voordat je bewaart."
+          ],
+          "steps": [],
+          "bullets": []
+        }
+      ]
+    },
+    {
+      "slug": "dubbele-verbindingen",
+      "category": "Verbindingen beheren",
+      "title": "Dubbele verbindingen beoordelen en opruimen",
+      "summary": "Vind ook hoofdmapkopieën waarvan al een variant in een submap staat.",
+      "sections": [
+        {
+          "title": "Hoofdmapkopieën opruimen",
+          "paragraphs": [],
+          "steps": [
+            "Open Dubbele verbindingen in de zijbalk.",
+            "Kies Hoofdmap met kopie in submap.",
+            "Controleer de getoonde hoofdmapregels en het voorbeeld van de andere map.",
+            "Kies Selecteer deze verbindingen om de zichtbare hoofdmapkopieën samen te selecteren, of selecteer een deel.",
+            "Kies Verwijder selectie… en controleer de bevestiging."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Zelf vergelijken",
+          "paragraphs": [
+            "Kies Alle dubbelen en sorteer op Site / map om te zien wat wel en niet in een submap staat. De kolom Verbinding sorteert op naam. De lijst herkent onder meer gelijke adressen, namen en genummerde kopieën zoals SERVER01 en SERVER01 1.",
+            "Mogelijk dubbel betekent dat je nog moet beoordelen of beide verbindingen werkelijk dezelfde bestemming en instellingen hebben. Een korte naam en een volledig adres hoeven zonder netwerkcontext niet dezelfde server te zijn."
+          ],
+          "steps": [],
+          "bullets": []
+        },
+        {
+          "title": "Kopieën beoordelen",
+          "paragraphs": [
+            "Met Kopieën beoordelen… vergelijk je gegevens per groep. Beoordeel de voorstellen, kies welke variant blijft en selecteer alleen goedgekeurde kopieën voor verwijdering. Volledig gelijke kopieën hebben een aparte snelle selectie.",
+            "Er wordt geen inhoud uit verwijderde items samengevoegd met de behouden verbinding. Controleer daarom notities, labels, mappen, accountkeuzes en overige instellingen vóór verwijderen."
+          ],
+          "steps": [],
+          "bullets": []
+        }
+      ]
+    },
+    {
+      "slug": "notities-en-websites",
+      "category": "Verbindingen beheren",
+      "title": "Notities en websites toevoegen",
+      "summary": "Houd relevante uitleg en beheerlinks bij dezelfde site als de servers.",
+      "sections": [
+        {
+          "title": "Notities bij een server",
+          "paragraphs": [
+            "Klik met rechts op een verbinding en kies Notities bewerken…. Bewaar de tekst. In een gedeelde site wordt de notitie onderdeel van de gedeelde inhoud en volgt zij dezelfde synchronisatie- en conflictregels.",
+            "Gebruik notities bijvoorbeeld voor de functie van een server, een onderhoudsafspraak of een verwijzing naar documentatie. Zet er geen wachtwoorden, privégegevens, tokens of herstelcodes in. Iedereen met toegang tot de gedeelde inhoud kan de notitie lezen."
+          ],
+          "steps": [],
+          "bullets": []
+        },
+        {
+          "title": "Een website toevoegen",
+          "paragraphs": [],
+          "steps": [
+            "Kies Bestand → Nieuwe website… of kies Website… onder de knop voor een nieuwe verbinding.",
+            "Vul een herkenbare titel en het volledige websiteadres in.",
+            "Kies de site en map en voeg eventueel labels of notities toe.",
+            "Bewaar en open het item. De website opent in je standaardbrowser."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Aanmelden bij een website",
+          "paragraphs": [
+            "Studio Remote deelt het websiteadres en de bijbehorende metadata, geen browsersessie of automatisch websitewachtwoord. De browser en de website regelen hun eigen aanmelding. Controleer het adres voordat je op de website inlogt."
+          ],
+          "steps": [],
+          "bullets": []
+        }
+      ]
+    },
+    {
+      "slug": "toetsenbord-en-sessies",
+      "category": "RDP gebruiken",
+      "title": "Sneltoetsen, tabs en actieve sessies",
+      "summary": "Werk met meerdere Windows-sessies en herken welke verbinding actief is.",
+      "sections": [
+        {
+          "title": "Mac-toetsen in Windows",
+          "paragraphs": [
+            "Klik eerst in het Windows-bureaublad zodat de sessie toetsenbordfocus heeft. De app gebruikt automatisch fysieke Windows-toetsinvoer; je hoeft hiervoor geen aparte optie per verbinding in te stellen. De Windows-sessie bepaalt de toetsenbordindeling."
+          ],
+          "steps": [],
+          "bullets": [
+            "Command-R opent Windows Uitvoeren; Command-E opent Windows Verkenner.",
+            "Command-L vergrendelt Windows; Command-D toont het Windows-bureaublad.",
+            "Bij veel bewerkacties wordt Command als Windows Control gebruikt, bijvoorbeeld Command-C, -V, -S en -F.",
+            "Mac-systeemcombinaties zoals Command-Q, Command-H en Command-Tab blijven bij macOS.",
+            "Gebruik in de sessiebalk Acties voor onder meer Ctrl+Alt+Delete, Windows Start en Alt+Tab."
+          ]
+        },
+        {
+          "title": "Een console neemt geen letters aan",
+          "paragraphs": [
+            "Klik in het betreffende Windows-venster. Controleer of de toetsenbordindeling in Windows klopt. Bij een oudere appversie kan een administratorconsole last hebben van de oude tekstinvoerroute; werk dan bij naar de actuele versie.",
+            "Werkt typen in Kladblok maar niet in één specifieke toepassing? Noteer de toepassing, Windows-versie en welke toetsen wel reageren. Meld ook of plakken werkt. Dat helpt onderscheid maken tussen focus, toetsinvoer en gedrag van de Windows-toepassing."
+          ],
+          "steps": [],
+          "bullets": []
+        },
+        {
+          "title": "Tabs en status",
+          "paragraphs": [
+            "Iedere geopende sessie krijgt een eigen tab. De geselecteerde tab en venstertitel geven aan welke sessie je bedient. Groen betekent verbonden, amber betekent verbinden en rood betekent mislukt. Meerdere tabs kunnen tegelijk groen zijn: dat toont hun verbindingsstatus, niet welke tab vooraan staat.",
+            "Normaal afmelden of verbreken vanuit Windows sluit de bijbehorende tab. Bij een fout blijft de tab beschikbaar voor controle en opnieuw verbinden. Via een rechtermuisklik op het Dock-icoon kun je open sessies terugvinden."
+          ],
+          "steps": [],
+          "bullets": []
+        },
+        {
+          "title": "Snel verbinden",
+          "paragraphs": [
+            "Gebruik Bestand → Snel verbinden… en voer een hostnaam in. Na een geslaagde eenmalige verbinding kun je Bewaar verbinding… kiezen zonder de bestaande sessie opnieuw te starten. Niet bewaren laat de sessie eenmalig."
+          ],
+          "steps": [],
+          "bullets": []
+        }
+      ]
+    },
+    {
+      "slug": "beeld-en-snelheid",
+      "category": "RDP gebruiken",
+      "title": "Leesbaar beeld en goede reactiesnelheid",
+      "summary": "Kies een passende beeldstand voor het scherm, de server en de verbinding.",
+      "sections": [
+        {
+          "title": "De beeldstand kiezen",
+          "paragraphs": [
+            "Open in de sessiebalk Beeld en kies de gewenste Beeldschaling."
+          ],
+          "steps": [],
+          "bullets": [
+            "Passend · leesbaar is de gewone, lichtere keuze.",
+            "Groter · 125%, 150% of 200% vergroot de weergave.",
+            "Retina · scherp levert meer beeldpunten en kan merkbaar meer van server en netwerk vragen."
+          ]
+        },
+        {
+          "title": "De wijziging is nog niet zichtbaar",
+          "paragraphs": [
+            "De app bewaart de keuze en vraagt een nieuwe beeldinstelling aan. Niet iedere server kan die direct tijdens de sessie verwerken. Lees de melding in de sessie; opnieuw verbinden kan nodig zijn om de gekozen stand te gebruiken.",
+            "Volledig scherm vergroot het sessievenster. Gebruik Verlaat volledig scherm om terug te gaan. Dit is een andere instelling dan Retina of de Windows-beeldschaling."
+          ],
+          "steps": [],
+          "bullets": []
+        },
+        {
+          "title": "Als typen, slepen of scrollen traag aanvoelt",
+          "paragraphs": [],
+          "steps": [
+            "Kies eerst Passend · leesbaar.",
+            "Controleer de kwaliteit en belasting van je VPN- of netwerkverbinding.",
+            "Sluit onnodige sessies en controleer of de Windows-server zelf zwaar belast is.",
+            "Vergelijk zo nodig dezelfde server via dezelfde netwerkroute.",
+            "Meld de appversie, beeldstand, Mac-model en het soort vertraging. Stuur geen serverwachtwoord mee."
+          ],
+          "bullets": []
+        }
+      ]
+    },
+    {
+      "slug": "klembord-en-bestanden",
+      "category": "RDP gebruiken",
+      "title": "Tekst en bestanden kopiëren tussen Mac en Windows",
+      "summary": "Gebruik het RDP-klembord voor tekst en losse bestanden; knippen verwijdert geen bronbestanden.",
+      "sections": [
+        {
+          "title": "Tekst kopiëren",
+          "paragraphs": [
+            "Zet Klembord delen met de server aan voor de verbinding. Kopieer en plak met de normale toetsen, terwijl de juiste sessie focus heeft. Serverbeleid kan klembordgebruik beperken.",
+            "Het delen van het klembord brengt bewust gekozen klembordinhoud binnen bereik van de andere kant. Kopieer geen geheimen als je die niet met de betreffende server wilt delen."
+          ],
+          "steps": [],
+          "bullets": []
+        },
+        {
+          "title": "Bestanden van Mac naar Windows",
+          "paragraphs": [],
+          "steps": [
+            "Kopieer gewone bestanden in Finder.",
+            "Klik in de juiste Windows-sessie.",
+            "Open de gewenste map in Windows Verkenner en plak.",
+            "Wacht totdat de app en Windows de overdracht hebben verwerkt."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Bestanden van Windows naar Mac",
+          "paragraphs": [],
+          "steps": [
+            "Kopieer de bestanden in Windows Verkenner binnen de sessie.",
+            "Kies in de sessiebalk Acties → Bestanden uit Windows kopiëren….",
+            "Wacht op de melding dat de bestanden klaarstaan om te plakken.",
+            "Plak in de gewenste map op je Mac."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Grenzen en fouten",
+          "paragraphs": [
+            "De bestandsroute ondersteunt maximaal 256 losse bestanden, tot 128 MB per bestand en 512 MB in totaal. Mappen worden niet als mapstructuur via deze route overgezet. Gebruik voor andere situaties bewust een doorgegeven map of een andere goedgekeurde overdracht.",
+            "Knippen wordt als kopiëren behandeld: de oorspronkelijke bestanden blijven behouden. Verwijder een bron pas zelf nadat je de kopie hebt gecontroleerd. De actie Bestandsoverdracht annuleren stopt een lopende overdracht.",
+            "Is een bestand niet lokaal beschikbaar, veranderd tijdens kopiëren of niet toegankelijk? Maak het eerst lokaal beschikbaar, selecteer het opnieuw en probeer opnieuw. Meldingen over een ontbrekende klembordengine vragen om een volledige app-update."
+          ],
+          "steps": [],
+          "bullets": []
+        }
+      ]
+    },
+    {
+      "slug": "lokale-mappen-doorgeven",
+      "category": "RDP gebruiken",
+      "title": "Mac-mappen beschikbaar maken in RDP",
+      "summary": "Geef alleen de mappen door die de betreffende Windows-server mag benaderen.",
+      "sections": [
+        {
+          "title": "Persoonlijke standaardmappen",
+          "paragraphs": [],
+          "steps": [
+            "Open Instellingen → Verbindingen → Standaardmappen….",
+            "Kies in Finder de mappen die je bewust beschikbaar wilt maken.",
+            "Geef elke doorgegeven schijf een herkenbare naam.",
+            "Controleer per verbinding of deze de standaardmappen moet gebruiken."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Een uitzondering per verbinding",
+          "paragraphs": [
+            "Open de verbindingseditor en de instellingen voor Mappen doorgeven. Je kunt de standaardmappen voor die verbinding uitschakelen of eigen mappen kiezen. Een eigen map met dezelfde schijfnaam vervangt voor die verbinding de standaardmap. Samen zijn maximaal acht doorgegeven schijven mogelijk.",
+            "Open sessies behouden de mappen waarmee ze zijn gestart. Start de verbinding opnieuw als een wijziging ook voor die sessie moet gelden. Windows-serverbeleid kan schijfdoorsturing beperken."
+          ],
+          "steps": [],
+          "bullets": []
+        },
+        {
+          "title": "Machtigingen blijven persoonlijk",
+          "paragraphs": [
+            "De gekozen Mac-mapmachtigingen gaan niet naar collega’s en niet mee in een overdraagbare herstelkopie. Op een andere Mac kies je de mappen opnieuw. Geef geen volledige thuismap door als een kleine werkmap voldoende is.",
+            "Bij een gewijzigde serverbestemming wordt persoonlijke maptoegang niet zomaar overgenomen. Controleer de nieuwe bestemming en de gewenste maptoegang."
+          ],
+          "steps": [],
+          "bullets": []
+        },
+        {
+          "title": "De map is verplaatst of niet toegankelijk",
+          "paragraphs": [
+            "Kies Map opnieuw kiezen… bij de betreffende schijf, of verwijder die schijf om zonder de map te verbinden. Een ongeldig geworden maprecht wordt niet omzeild met alleen het oude pad."
+          ],
+          "steps": [],
+          "bullets": []
+        }
+      ]
+    },
+    {
+      "slug": "servercertificaten",
+      "category": "Accounts en beveiliging",
+      "title": "Een servercertificaat beoordelen en onthouden",
+      "summary": "Vertrouw een specifieke server en vingerafdruk na controle, met een nieuwe waarschuwing bij verandering.",
+      "sections": [
+        {
+          "title": "Bij een onbekend certificaat",
+          "paragraphs": [],
+          "steps": [
+            "Controleer dat je met de bedoelde server en poort verbindt.",
+            "Open Certificaat bekijken… en vergelijk de SHA-256-vingerafdruk via een vertrouwd kanaal met je beheerder.",
+            "Beoordeel ook een eventuele naamafwijking.",
+            "Kies Vertrouw en verbind als de controle klopt. Laat Onthoud voor deze server aan staan als je die exacte keuze op deze Mac wilt bewaren."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Wanneer verschijnt de waarschuwing opnieuw?",
+          "paragraphs": [
+            "De bewaarde keuze geldt voor het exacte serveradres, de poort, de certificaatvingerafdruk en de geldigheidsperiode. Een gewijzigd certificaat of een andere bestemming vraagt opnieuw beoordeling. Verlopen of nog niet geldige certificaten worden niet door een oude keuze goedgekeurd.",
+            "Een nieuwe waarschuwing kan horen bij een legitieme certificaatvernieuwing, maar kan ook op een verkeerde bestemming of een aanval wijzen. Beoordeel de nieuwe gegevens voordat je opnieuw vertrouwt."
+          ],
+          "steps": [],
+          "bullets": []
+        },
+        {
+          "title": "Een keuze vergeten",
+          "paragraphs": [
+            "Open Instellingen → Beveiliging → Onthouden servercertificaten…. Bekijk de server en vergeet de keuze die je wilt intrekken. Deze voorkeuren zijn persoonlijk voor de lokale bibliotheek en worden niet met collega’s gedeeld of als portabele back-up meegenomen.",
+            "Een serveruitzondering geeft geen algemene uitzondering voor een RD Gateway. De app biedt geen instelling om ieder certificaat voor iedere server ongecontroleerd te accepteren."
+          ],
+          "steps": [],
+          "bullets": []
+        }
+      ]
+    },
+    {
+      "slug": "backup-en-herstel",
+      "category": "Herstel en problemen",
+      "title": "Een back-up maken en veilig herstellen",
+      "summary": "Houd persoonlijk herstel gescheiden van de gedeelde bedrijfsbibliotheek.",
+      "sections": [
+        {
+          "title": "Je persoonlijke back-up",
+          "paragraphs": [],
+          "steps": [
+            "Open Bibliotheek → Meer opties → Back-up en herstel….",
+            "Kies Persoonlijke back-up maken.",
+            "Kies een sterk, uniek back-upwachtwoord en bewaar dat veilig.",
+            "Bewaar het versleutelde .srbackup-bestand op een passende, beveiligde locatie."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Een back-up is geen deelbestand",
+          "paragraphs": [
+            "Een persoonlijke back-up kan opgeslagen serverwachtwoorden en andere eigen geheimen bevatten. Geef dit bestand en het wachtwoord niet aan collega’s. Gebruik Delen en synchroniseren voor samenwerking.",
+            "Bedrijfsgegevens uit een gekoppelde gedeelde map, het bibliotheekwachtwoord en lokale mapmachtigingen zijn geen vervanging van de bedrijfsbron in een persoonlijke back-up. De organisatie moet de volledige gedeelde map met alle revisies zelf laten back-uppen."
+          ],
+          "steps": [],
+          "bullets": []
+        },
+        {
+          "title": "Terugzetten",
+          "paragraphs": [],
+          "steps": [
+            "Open Back-up en herstel… en kies Back-up terugzetten.",
+            "Selecteer de juiste .srbackup en voer het bijbehorende wachtwoord in.",
+            "Controleer de getoonde inhoud en bevestig het herstel.",
+            "De app maakt een afzonderlijke bibliotheek aan; de oorspronkelijke bestanden en accounts blijven behouden.",
+            "Kies Mac-mappen opnieuw en open gedeelde bedrijfsmappen afzonderlijk."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Een mapbibliotheek verplaatsen of herstellen",
+          "paragraphs": [
+            "Behoud de volledige map met alle revisies en hetzelfde herkenningsbestand. Selecteer de nieuwe locatie daarna expliciet in Finder. Alleen een manifest of een los lokaal catalogusbestand kopiëren is onvoldoende.",
+            "Krijg je een fout over een ontbrekende sleutel, onvolledige geschiedenis of beschadigde inhoud? Bewaar de huidige bestanden en herstel vanuit een geschikte volledige kopie. Verwijder geen markers of revisies om de melding weg te krijgen."
+          ],
+          "steps": [],
+          "bullets": []
+        }
+      ]
+    },
+    {
+      "slug": "veilig-samenwerken-en-activiteit",
+      "category": "Accounts en beveiliging",
+      "title": "Veilig samenwerken en activiteit begrijpen",
+      "summary": "Combineer versleutelde bibliotheekgegevens met goed toegangs- en apparaatbeheer.",
+      "sections": [
+        {
+          "title": "De beveiligingsgrenzen",
+          "paragraphs": [
+            "De gedeelde maproute versleutelt de bibliotheekinhoud met AES-256-GCM en leidt de sleutel af van het bibliotheekwachtwoord. Een sterk, uniek wachtwoord blijft nodig. De naam en vaste identiteit in het herkenningsbestand zijn zichtbaar.",
+            "Iedereen die de bibliotheekbestanden en het wachtwoord heeft, kan de gedeelde inhoud lezen. Mensen met schrijfrechten kunnen ook publiceren. Deze route heeft geen afzonderlijke beheerrollen, centrale SSO-sessie of automatische vervaldatum voor al ontvangen gegevens."
+          ],
+          "steps": [],
+          "bullets": []
+        },
+        {
+          "title": "Uitdiensttreding en toegang intrekken",
+          "paragraphs": [
+            "De organisatie trekt maprechten in via haar bestandsdienst en beheert apparaten via het eigen beleid. Een eerder ontvangen of geëxporteerde kopie wordt daarmee niet op afstand onleesbaar of gewist. Houd daar rekening mee bij het delen van gevoelige inhoud.",
+            "Bewaar het wachtwoord bij meer dan één bevoegde beheerder in een goedgekeurde wachtwoordkluis. Maak de bedrijfsbron en het herstel niet afhankelijk van één persoonlijke laptop of één iCloud-eigenaar."
+          ],
+          "steps": [],
+          "bullets": []
+        },
+        {
+          "title": "Activiteit inschakelen",
+          "paragraphs": [
+            "Open het beheer van een verbonden gedeelde mapbibliotheek en kies Activiteit…. De functie staat aanvankelijk uit. Werk alle deelnemers bij naar een compatibele versie voordat je activiteit voor de bibliotheek inschakelt.",
+            "Kies bewust een zichtbare naam. De app gebruikt anders een willekeurig apparaatpseudoniem. Het overzicht toont onder meer toevoegingen, wijzigingen, verwijderingen en welke velden zijn aangepast; geen oude of nieuwe veldwaarden. iCloud-sites hebben dit activiteitsoverzicht niet."
+          ],
+          "steps": [],
+          "bullets": []
+        },
+        {
+          "title": "Wat activiteit niet bewijst",
+          "paragraphs": [
+            "Namen en tijden zijn door deelnemers opgegeven. Iedereen met hetzelfde bibliotheekwachtwoord kan gegevens onder een opgegeven naam maken; iemand met schrijfrechten kan bestanden verwijderen of oude bestanden terugplaatsen. Activiteit is daarom hulp bij samenwerking, geen onafhankelijk of onvervalsbaar auditlog.",
+            "De app gebruikt geen activiteitstijd om een conflict automatisch te winnen. Bestaande lokale revisiegegevens helpen een ontbrekende bekende geschiedenis signaleren, maar een nieuwe installatie kan niet bewijzen dat een ogenschijnlijk complete oudere geschiedenis volledig is."
+          ],
+          "steps": [],
+          "bullets": []
+        },
+        {
+          "title": "Een probleem veilig melden",
+          "paragraphs": [
+            "Noem de appversie, macOS-versie, de handeling en de precieze foutmelding. Maak gevoelige namen en adressen onleesbaar in schermafbeeldingen. Stuur geen bibliotheekbestanden, serverwachtwoorden, tokens, persoonlijke back-ups of herstelcodes mee bij een eerste supportmelding.",
+            "Denk je een beveiligingsprobleem te hebben gevonden? Beschrijf eerst de stappen en gevolgen met fictieve gegevens. Deel gevoelige technische details alleen via een afgesproken rechtstreeks supportkanaal."
+          ],
+          "steps": [],
+          "bullets": []
+        }
+      ]
+    }
+  ]
+}
