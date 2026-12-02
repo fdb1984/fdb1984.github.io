@@ -1,0 +1,66 @@
+{
+  "title": "Privacy bij Studio Remote",
+  "updated": "2 december 2026",
+  "sections": [
+    {
+      "title": "Je bibliotheek en je eigen accounts",
+      "paragraphs": [
+        "Studio Remote bewaart je verbindingen en instellingen in een lokale versleutelde bibliotheek. Op de Mac worden opgeslagen geheimen via de macOS-sleutelhanger beschermd. De app gebruikt geen onversleuteld bestand als vervanging wanneer die beveiligde opslag niet beschikbaar is.",
+        "Je serveraccounts worden apart gehouden van gewone gedeelde bibliotheekgegevens. Gebruikersnamen, accountdomeinen, accountkoppelingen, wachtwoorden en lokale maptoestemmingen worden niet als gewone gedeelde metadata aan collega's uitgegeven. Deel nooit een persoonlijke herstelkopie om een collega uit te nodigen: zo'n kopie kan juist wel je persoonlijke geheimen bevatten."
+      ]
+    },
+    {
+      "title": "Wat je met anderen deelt",
+      "paragraphs": [
+        "Een gedeelde bibliotheek is bedoeld voor servernamen en adressen, poorten, gateways, sites, mappen, labels, websites en gezamenlijke notities. De deelnemers die toegang hebben, kunnen deze inhoud zien volgens de rechten van de gekozen deelmethode.",
+        "Vrije tekst en websiteadressen zijn inhoud die je zelf toevoegt. Zet daar geen wachtwoorden, toegangstokens of andere persoonlijke geheimen in. De app kan niet voorkomen dat je zelf gevoelige informatie in een gedeelde notitie plakt."
+      ]
+    },
+    {
+      "title": "Een gedeelde bedrijfsmap",
+      "paragraphs": [
+        "Wanneer je een lokaal beschikbare gedeelde map kiest, bijvoorbeeld een bedrijfsmap die OneDrive synchroniseert, leest en schrijft Studio Remote daarin bibliotheekbestanden. Je organisatie en de synchronisatieclient beheren wie die map mag openen en hoe bestanden worden overgebracht. De app heeft hiervoor geen actieve Graph-aanmelding of SharePoint-beheermachtiging nodig.",
+        "De servergegevens, notities en eventuele activiteit staan in geauthenticeerd versleutelde revisies. Het formaat gebruikt AES-256-GCM en een met PBKDF2-HMAC-SHA256 afgeleide wachtwoordsleutel. Gebruik een sterk, uniek bibliotheekwachtwoord en deel dat via een passend apart kanaal.",
+        "Bestandsmetadata is niet volledig geheim. Het leesbare manifest bevat onder meer de bibliotheeknaam en vaste bibliotheek- en mapidentificaties. Ook bestandsgroottes, aantallen en tijden zijn zichtbaar. Kies een neutrale bibliotheeknaam wanneer de naam zelf vertrouwelijk is.",
+        "Het intrekken van toegang tot een map maakt een eerder gekopieerd bestand of een bekende sleutel niet onleesbaar. Een ontgrendelde app of overgenomen computer kan ook zichtbare inhoud en toegankelijke sleutels prijsgeven. Apparaatbeveiliging en het accountbeheer van je organisatie blijven nodig."
+      ]
+    },
+    {
+      "title": "iCloud en persoonlijk herstel",
+      "paragraphs": [
+        "Als je iCloud inschakelt, wisselt Studio Remote de daarvoor gekozen gegevens uit via Apple CloudKit. Gedeelde iCloud-sites gebruiken Apples encryptedValues en het sleutelbeheer van CloudKit. Dit is een andere bescherming dan het eigen versleutelde bestandsformaat voor gedeelde mappen.",
+        "De iCloud-deelfunctie kan de naam, rol, uitnodigingsstatus en rechten van deelnemers tonen voor zover Apple die gegevens beschikbaar maakt. Apple beheert de accountaanmelding en de deelinfrastructuur. Een iCloud-site heeft één eigenaar; die eigenaar kan niet via Studio Remote aan een ander Apple-account worden overgedragen.",
+        "De afzonderlijke persoonlijke iCloud-herstelkopie heeft een eigen versleutelingslaag en gebruikt een gesynchroniseerde herstelsleutel in de Apple-sleutelhanger. Behandel een herstelkopie als persoonlijk en vertrouwelijk."
+      ]
+    },
+    {
+      "title": "RDP, klembord en lokale mappen",
+      "paragraphs": [
+        "Voor een RDP-sessie maakt de app verbinding met de door jou ingestelde server en, indien nodig, RD Gateway. Die systemen ontvangen de gegevens die nodig zijn voor de sessie, waaronder je gekozen aanmelding en je handelingen binnen Windows. Het logging- en bewaarbeleid van die systemen wordt door hun beheerder bepaald.",
+        "Wanneer je klemborduitwisseling of lokale mappen in een sessie gebruikt, kan inhoud naar de externe computer worden overgebracht. Kies alleen mappen die je daar beschikbaar wilt maken. Lokale maptoestemmingen blijven bij jouw apparaat. Websitevermeldingen openen via de door het systeem gekozen browser; daarna geldt ook het beleid van die website."
+      ]
+    },
+    {
+      "title": "Activiteit in een gedeelde bibliotheek",
+      "paragraphs": [
+        "Je kunt activiteit voor een ondersteunde gedeelde mapbibliotheek expliciet inschakelen. Daarvoor kiest de deelnemer een zichtbare naam. De app bewaart een willekeurige identificatie voor die bibliotheek en legt vast welke objecten en soorten velden zijn gewijzigd. De activiteit bevat geen oude of nieuwe veldwaarden, notitietekst, lokale paden, wachtwoorden of tokens.",
+        "Deze geschiedenis wordt met de bibliotheekrevisies versleuteld. De naam en tijd worden door de client opgegeven. Iemand met de gedeelde sleutel kan een andere naam gebruiken en iemand met maprechten kan bestanden verwijderen. Activiteit is daarom een operationeel overzicht, geen onveranderbaar of onafhankelijk gecontroleerd auditlog."
+      ]
+    },
+    {
+      "title": "Advertenties, metingen en ondersteuning",
+      "paragraphs": [
+        "De huidige app bevat geen actieve advertentie- of trackingintegratie. In de beoordeelde appbron is geen apart analysetelemetrie- of foutrapportagesysteem van De Bruin Studio aangetroffen. De definitieve Store-privacyinformatie moet overeenkomen met het daadwerkelijke uitgebrachte pakket en de Apple-instellingen.",
+        "Apple, je besturingssysteem, de synchronisatiedienst en de beheerders van je RDP-omgeving kunnen hun eigen gebruiks-, netwerk- of diagnosegegevens verwerken volgens hun instellingen en beleid. Deel geen wachtwoorden, herstelkopieën of volledige bedrijfsbibliotheken in een supportverzoek. Beperk schermafbeeldingen en logbestanden tot de informatie die nodig is om het probleem uit te leggen."
+      ]
+    },
+    {
+      "title": "Bewaren, verwijderen en je keuzes",
+      "paragraphs": [
+        "Je beheert de lokale bibliotheken, gekozen cloudkoppelingen, exports en herstelkopieën. Een lokale site verwijderen is niet automatisch hetzelfde als de bijbehorende iCloud-deling beëindigen of een gedeelde map voor alle collega's verwijderen. Controleer de melding in de app voordat je inhoud verwijdert.",
+        "Kopieën op andere apparaten, in exports of in de versiegeschiedenis van je opslagdienst kunnen blijven bestaan. Bewaartermijnen en rechten van collega's moeten daarom ook bij de gekozen opslagdienst en binnen je organisatie worden beheerd.",
+        "Voor vragen over de privacypraktijken van De Bruin Studio wordt bij publicatie een bevestigd contactkanaal opgenomen. Vragen over de inhoud en rechten van een bedrijfsbibliotheek kun je ook richten aan de beheerder van die omgeving."
+      ]
+    }
+  ]
+}
