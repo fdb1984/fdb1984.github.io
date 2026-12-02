@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "passed": true,
+  "actualMacBuild": "1.0.0 (56)",
+  "language": "nl",
+  "actualDesktopAssemblySha256": "4b64cab651ec95bfe6b248c425729b84b21ca37811e2c0f95d8436ee574292e7",
+  "actualCoreAssemblySha256": "48c5c4d70263c07ba43705a154d607a0e2692189b030d5dc721589e7b15cbeaf",
+  "rendererAssemblySha256": "7803578f72e0ff2dff055a618dcc0860a6fcb7559fae248d9aa2906743ffa50a",
+  "sourceProductCodeCompiledIntoRenderer": false,
+  "productNativeCalls": 0,
+  "fakeCloudBridgeUsed": false,
+  "syntheticServers": 8,
+  "syntheticWebsites": 1,
+  "fixtureAddressSuffix": ".example.invalid",
+  "fixtureSite": "Voorbeeldomgeving",
+  "realOrClaimedConnectedRdpSessions": 0,
+  "actualCloudSyncConfigured": false,
+  "personalHintsExcludedFromSharedProjection": true,
+  "installedTestFlightAppOpened": false,
+  "companyLibraryAccessed": false,
+  "osKeychainClipboardNetworkOrNativeUiAccessed": false,
+  "pixelEditingOrCompositingPerformed": false,
+  "captures": [
+    {
+      "file": "library-dark.png",
+      "width": 1440,
+      "height": 900,
+      "sha256": "230ed575a3753b8d9139ff73c1fdd24ab4d6e553cd5db7a203d20b1d65777f52",
+      "storeEligible": true,
+      "description": "actual library overview; synthetic example data"
+    },
+    {
+      "file": "library-light.png",
+      "width": 1440,
+      "height": 900,
+      "sha256": "739c336c09d9b6ed09c63a855fb902cf536f7a0e43f11cf7c3523bba25d85484",
+      "storeEligible": true,
+      "description": "actual library overview; synthetic example data"
+    },
+    {
+      "file": "shared-library.png",
+      "width": 1440,
+      "height": 900,
+      "sha256": "d0c89090a22fa0551b94f33eaabf007f3ff21fe4577c0d66a2264a3018fb6cc2",
+      "storeEligible": true,
+      "description": "actual selected site and shared-notes inspector; no active cloud or RDP session"
+    },
+    {
+      "file": "new-library-dialog.png",
+      "width": 520,
+      "height": 350,
+      "sha256": "1163b6460267bea9c02fa9a7d630a5b2a980205a4505137fd07b81fb4b936158",
+      "storeEligible": false,
+      "description": "actual fixed-size product dialog; synthetic fixture, no provider operation"
+    },
+    {
+      "file": "sharing-hub-dialog.png",
+      "width": 550,
+      "height": 343,
+      "sha256": "97828de28c4a02e18e5503f523e8a500f299f641d2106e93b2eb3c1378fbe1c0",
+      "storeEligible": false,
+      "description": "actual fixed-size product dialog; synthetic fixture, no provider operation"
+    }
+  ],
+  "limitations": [
+    "Actual product controls rendered headlessly with Skia, without native macOS window chrome.",
+    "The catalogue is entirely fictional; these images do not prove live RDP or cloud delivery.",
+    "Separate product dialogs retain their actual fixed geometry and are website assets, not Store-sized screenshots."
+  ]
+}

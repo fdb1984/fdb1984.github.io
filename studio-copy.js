@@ -279,3 +279,18 @@ window.PRODUCT_TRANSLATIONS = (() => {
   for(const [language,copy] of Object.entries(remote)) window.PRODUCT_TRANSLATIONS[language].remote=copy;
 })();
 
+// Keep the full app family visible in every studio language.
+(() => {
+  const family = {
+    nl: {intro:'Voor je dag, je huis, je dronevlucht en je werk. Gemaakt om snel te begrijpen en prettig te gebruiken.',meta:'MigraineMaatje, HomeScreen, DroneGlance en Studio Remote. Duidelijke apps van de Bruin Studio voor je dag, je huis, je dronevlucht en je werk.',caption:'De echte app, met voorbeeldgegevens.'},
+    en: {intro:'For your day, your home, your drone flight and your work. Built to be easy to understand and pleasant to use.',meta:'MigraineMaatje, HomeScreen, DroneGlance and Studio Remote. Clear apps by de Bruin Studio for your day, home, drone flight and work.',caption:'The actual app, with demo data.'},
+    de: {intro:'Für deinen Alltag, dein Zuhause, deinen Drohnenflug und deine Arbeit. Leicht zu verstehen und angenehm zu nutzen.',meta:'MigraineMaatje, HomeScreen, DroneGlance und Studio Remote. Klare Apps von de Bruin Studio für Alltag, Zuhause, Drohnenflug und Arbeit.',caption:'Die echte App mit Beispieldaten.'},
+    fr: {intro:'Pour votre quotidien, votre maison, vos vols de drone et votre travail. Des apps simples à comprendre et agréables à utiliser.',meta:'MigraineMaatje, HomeScreen, DroneGlance et Studio Remote. Des apps claires de de Bruin Studio pour le quotidien, la maison, les vols de drone et le travail.',caption:'La véritable app, avec des données de démonstration.'}
+  };
+  for(const [language, text] of Object.entries(family)) {
+    const copy=window.PRODUCT_TRANSLATIONS[language];
+    copy.hero.description=text.intro;
+    copy.meta.description=text.meta;
+    copy.remote.caption=text.caption;
+  }
+})();
