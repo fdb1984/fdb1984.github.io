@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>de Bruin Studio - rustige apps voor echte momenten</title>
+  <title>de Bruin Studio — Apps</title>
   <meta name="description" content="Ontdek MigraineMaatje, HomeScreen, DroneGlance en Studio Remote. Duidelijke apps van de Bruin Studio voor je dag, je huis, je dronevlucht en je werk.">
   <meta name="theme-color" content="#07090b">
   <meta property="og:type" content="website">
@@ -17,8 +17,8 @@
   <meta name="twitter:description" content="MigraineMaatje, HomeScreen, DroneGlance en Studio Remote van de Bruin Studio.">
   <link rel="canonical" href="https://debruinstudio.nl/">
   <link rel="icon" href="favicon.svg">
-  <link rel="stylesheet" href="product-site.css?v=20261202-remote57">
-  <link rel="stylesheet" href="droneatlas/drone.css?v=20261115-discovery">
+  <link rel="stylesheet" href="product-site.css?v=20261202-overview61">
+  <link rel="stylesheet" href="studio-overview.css?v=20261202-overview61">
   <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
@@ -102,108 +102,13 @@
   ]
 }</script>
 </head>
-<body class="studio-home studio-home-v3" data-languages="nl,en,de,fr" data-default-language="nl">
-  <a class="skip-link" href="#main" data-i18n="global.skip">Ga naar inhoud</a>
-
-  <header class="site-nav">
-    <div class="shell site-nav-inner">
-      <a class="brand-link studio-brand" href="#main">
-        <img src="de-bruin-studio-mark.svg" alt="" width="32" height="32">
-        <span><strong>de Bruin Studio</strong></span>
-      </a>
-      <div class="nav-cluster">
-        <nav class="nav-links" data-i18n-aria="global.navigationLabel">
-          <a href="#apps" data-i18n="nav.apps">Apps</a>
-          <a href="#studio" data-i18n="nav.studio">Studio</a>
-        </nav>
-        <div class="language-switch" data-i18n-aria="global.languageLabel">
-          <button type="button" data-lang="nl">NL</button>
-          <button type="button" data-lang="en">EN</button>
-          <button type="button" data-lang="de">DE</button>
-          <button type="button" data-lang="fr">FR</button>
-        </div>
-        <a class="nav-store" href="#apps" data-i18n="nav.discover">Ontdek de apps</a>
-      </div>
-    </div>
-  </header>
-
-  <main id="main">
-    <section class="studio-v3-hero">
-      <div class="shell">
-        <div class="studio-v3-intro" data-reveal>
-          <p class="eyebrow" data-i18n="hero.eyebrow">de Bruin Studio</p>
-          <h1 data-i18n="hero.title">Duidelijkheid voor echte momenten.</h1>
-          <p data-i18n="hero.description">Voor je dag, je huis, je dronevlucht en je werk. Gemaakt om snel te begrijpen en prettig te gebruiken.</p>
-          <nav class="studio-v3-app-jump" aria-label="Apps"><a href="#migraine">MigraineMaatje</a><a href="#homekit">HomeScreen for HomeKit</a><a href="#droneatlas">DroneGlance</a><a href="#studioremote">Studio Remote</a></nav>
-        </div>
-
-        <div class="studio-v3-apps" id="apps">
-          <article class="studio-v3-card studio-v3-migraine" id="migraine" data-reveal>
-            <div class="studio-v3-card-copy">
-              <div class="studio-v3-app-name"><img src="migrainemaatje-icon.png" alt="" width="54" height="54"><div><span>iPhone · iPad · Watch · Android</span><strong>MigraineMaatje</strong></div></div>
-              <h2 data-i18n="migraine.promise">Je migraine-dagboek, zonder extra gedoe.</h2>
-              <p data-i18n="migraine.description">Leg een aanval snel vast en vind later terug wat medicatie, herstel en je eigen patronen laten zien.</p>
-              <div class="studio-v3-actions"><a class="primary-action" href="migrainemaatje/" data-i18n-href="links.migraine" data-i18n="actions.migraine">Zo werkt MigraineMaatje</a></div>
-            </div>
-            <div class="studio-v3-card-media"><img data-image="migraineHero" width="1320" height="2868" loading="eager"></div>
-          </article>
-
-          <article class="studio-v3-card studio-v3-home" id="homekit" data-reveal data-reveal-delay="1">
-            <div class="studio-v3-card-copy">
-              <div class="studio-v3-app-name"><img src="homescreen-icon.png" alt="" width="54" height="54"><div><span>iPhone · iPad</span><strong>HomeScreen for HomeKit</strong></div></div>
-              <h2 data-i18n="home.promise">Je HomeKit-woning in één oogopslag.</h2>
-              <p data-i18n="home.description">Je woning in beeld op iPad, dagelijkse bediening op iPhone en je eigen favorieten in CarPlay.</p>
-              <div class="studio-v3-actions"><a class="primary-action" href="homescreen/" data-i18n-href="links.home" data-i18n="actions.home">Zo werkt HomeScreen</a></div>
-            </div>
-            <div class="studio-v3-card-media"><img data-image="homeDashboard" width="2752" height="2064" loading="eager"></div>
-          </article>
-
-          <article class="studio-v3-card studio-v3-drone" id="droneatlas" data-reveal>
-            <div class="studio-v3-card-copy">
-              <div class="studio-v3-app-name"><img src="droneatlas/icon.png" alt="" width="54" height="54"><div><span data-i18n="drone.status">iPhone en Android · NL en BE</span><strong>DroneGlance</strong></div></div>
-              <h2 data-i18n="drone.promise">Mag ik hier vliegen met mijn drone?</h2>
-              <p role="note"><strong>Begin gratis op iPhone of Android. Eén vast thuisland met advertenties; Premium is optioneel.</strong></p>
-              <p data-i18n="drone.description">Je vliegplek, de voorwaarden en het weer bij elkaar. Eén vast ondersteund thuisland gratis met advertenties; Premium optioneel. Voor iPhone en Android in Nederland en België, met Nederlands en Engels in versie 1.0.6.</p>
-              <div class="studio-v3-actions"><a class="primary-action" href="https://apps.apple.com/nl/app/droneglance/id6820891449" data-i18n="drone.action">Download voor iPhone</a><a class="secondary-action" href="https://play.google.com/store/apps/details?id=nl.debruinstudio.droneglance" data-i18n="drone.androidAction">Download voor Android</a><a class="secondary-action" href="droneatlas/" data-i18n-href="drone.detailsHref" data-i18n="drone.details">Ontdek DroneGlance</a><a class="studio-drone-guide" href="droneatlas/waar-mag-ik-vliegen.html" data-i18n="drone.guide">Waar mag ik vliegen? Lees de vliegcheck</a></div>
-            </div>
-            <div class="studio-v3-card-media" aria-hidden="true"><img src="droneatlas/drone-render.png" alt="" width="1254" height="1254" loading="lazy"></div>
-          </article>
-          <article class="studio-v3-card studio-v3-remote" id="studioremote">
-            <div class="studio-v3-card-copy">
-              <div class="studio-v3-app-name"><img src="studioremote/assets/icon.png" alt="" width="54" height="54"><div><span data-i18n="remote.status">Mac · openbare release in voorbereiding</span><strong>Studio Remote</strong></div></div>
-              <h2 data-i18n="remote.promise">Je servers. Eén helder overzicht.</h2>
-              <p data-i18n="remote.description">Een overzichtelijke RDP-app voor Mac. Organiseer verbindingen en werk samen met een gedeelde bibliotheek. Je aanmeldgegevens blijven persoonlijk.</p>
-              <div class="studio-v3-actions"><a class="primary-action" href="studioremote/" data-i18n-href="remote.href" data-i18n="remote.action">Ontdek Studio Remote</a></div>
-            </div>
-            <figure class="studio-remote-preview"><a href="studioremote/" data-i18n-href="remote.href"><img src="studioremote/assets/library-dark.png" alt="Studio Remote met verzonnen voorbeeldservers, mappen en favorieten." width="1440" height="900" loading="lazy" decoding="async"></a><figcaption data-i18n="remote.caption">De echte app, met voorbeeldgegevens.</figcaption></figure>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="studio-v3-about" id="studio">
-      <div class="shell studio-v3-about-inner">
-        <div><p class="eyebrow" data-i18n="studio.eyebrow">de Bruin Studio</p><h2 data-i18n="studio.title">Klein genoeg om te luisteren.</h2></div>
-        <div><p data-i18n="studio.description">Onafhankelijk ontworpen en gebouwd in Nederland, met directe aandacht voor de mensen die de apps gebruiken.</p><div class="studio-v3-maker-facts"><span data-i18n="principles.oneTitle">Geen advertenties</span><span data-i18n="principles.twoTitle">Geen verkoop van gegevens</span><span data-i18n="principles.threeTitle">Direct contact met mij</span></div><a class="primary-action" href="mailto:info@debruinstudio.nl" data-i18n="studio.contact">Mail de Bruin Studio</a></div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="shell footer-grid">
-      <div class="footer-brand"><strong>de Bruin Studio</strong><span>© 2026</span></div>
-      <nav class="footer-links" data-i18n-aria="global.footerLabel">
-        <a href="migrainemaatje/support.html" data-i18n-href="links.migraineSupport">MigraineMaatje support</a>
-        <a href="homescreen/support.html" data-i18n-href="links.homeSupport">HomeScreen support</a>
-        <a href="droneatlas/support.html">DroneGlance support</a>
-        <a href="studioremote/support/" data-i18n-href="remote.supportHref">Studio Remote support</a>
-        <a href="mailto:info@debruinstudio.nl" data-i18n="footer.contact">Contact</a>
-      </nav>
-    </div>
-  </footer>
-
-  <script src="studio-copy.js?v=20261202-review59"></script>
-  <script src="product-site.js?v=20260830e"></script>
-</body>
-</html>
-
+<body class="studio-overview" data-languages="nl,en,de,fr" data-default-language="nl">
+<a class="skip-link" href="#main" data-i18n="global.skip">Ga naar inhoud</a>
+<header class="studio-header"><div class="studio-shell studio-header-inner"><a class="studio-brand" href="/" aria-label="de Bruin Studio"><img src="/de-bruin-studio-mark.svg" width="34" height="34" alt=""><strong>de Bruin Studio</strong></a><nav class="studio-nav" aria-label="Hoofdnavigatie" data-i18n-aria="global.navigationLabel"><a href="#apps" data-i18n="nav.apps" aria-current="page">Apps</a><a href="/support/" data-i18n-href="links.support" data-i18n="nav.support">Ondersteuning</a><a href="#studio" data-i18n="nav.studio">Over de studio</a></nav><details class="language-menu"><summary aria-label="Taal kiezen" data-i18n-aria="global.languageLabel"><span data-i18n="global.currentLanguage">NL</span><svg width="12" height="8" viewBox="0 0 12 8" aria-hidden="true"><path d="m1 1 5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></summary><div role="group" aria-label="Taal kiezen" data-i18n-aria="global.languageLabel"><button type="button" data-lang="nl">Nederlands</button><button type="button" data-lang="en">English</button><button type="button" data-lang="de">Deutsch</button><button type="button" data-lang="fr">Français</button></div></details></div></header>
+<main id="main"><section class="studio-shell studio-intro"><p class="studio-eyebrow">de Bruin Studio</p><h1 data-i18n="hero.title">Vier apps. Elk een eigen taak.</h1><p data-i18n="hero.description">Kies wat je nodig hebt. Elke app heeft zijn eigen uitleg, downloads en ondersteuning.</p></section><section class="studio-shell" id="apps" aria-label="Apps"><div class="app-directory"><a class="studio-app studio-app-migraine" href="/migrainemaatje/" data-i18n-href="links.migraine" aria-labelledby="migraine-name" aria-describedby="migraine-description"><img class="app-icon" src="migrainemaatje-icon.png" width="56" height="56" alt=""><div class="app-copy"><span class="app-category" data-i18n="migraine.category">Gezondheid</span><h2 id="migraine-name">MigraineMaatje</h2><p id="migraine-description" data-i18n="migraine.description">Je aanvallen, medicatie en herstel overzichtelijk bij elkaar.</p><p class="app-platform" data-i18n="migraine.status">iPhone · iPad · Apple Watch · Android</p><small class="app-language-note" data-i18n="migraine.languageNote"></small><span class="app-action" data-i18n="actions.view">Bekijk app</span></div><div class="app-preview" aria-hidden="true"><img src="migrainemaatje/assets/web-2026-10-07/nl/hero.png" data-image="migraineHero" alt="" loading="lazy" decoding="async"></div></a>
+<a class="studio-app studio-app-home" href="/homescreen/" data-i18n-href="links.home" aria-labelledby="home-name" aria-describedby="home-description"><img class="app-icon" src="homescreen-icon.png" width="56" height="56" alt=""><div class="app-copy"><span class="app-category" data-i18n="home.category">Thuis</span><h2 id="home-name">HomeScreen for HomeKit</h2><p id="home-description" data-i18n="home.description">Een persoonlijk dashboard voor je HomeKit-woning.</p><p class="app-platform" data-i18n="home.status">iPhone · iPad · CarPlay</p><small class="app-language-note" data-i18n="home.languageNote"></small><span class="app-action" data-i18n="actions.view">Bekijk app</span></div><div class="app-preview" aria-hidden="true"><img src="homescreen/assets/web-2026-11-26/ipad/nl/01-dashboard.png" data-image="homeDashboard" alt="" loading="lazy" decoding="async"></div></a>
+<a class="studio-app studio-app-drone" href="/droneatlas/" data-i18n-href="links.drone" aria-labelledby="drone-name" aria-describedby="drone-description"><img class="app-icon" src="droneatlas/icon.png" width="56" height="56" alt=""><div class="app-copy"><span class="app-category" data-i18n="drone.category">Onderweg</span><h2 id="drone-name">DroneGlance</h2><p id="drone-description" data-i18n="drone.description">Je vliegplek, vliegregels en het weer bij elkaar.</p><p class="app-platform" data-i18n="drone.status">iPhone · Android · Nederland en België</p><small class="app-language-note" data-i18n="drone.languageNote"></small><span class="app-action" data-i18n="actions.view">Bekijk app</span></div><div class="app-preview" aria-hidden="true"><img src="droneatlas/drone-render.png"  alt="" loading="lazy" decoding="async"></div></a>
+<a class="studio-app studio-app-remote" href="/studioremote/" data-i18n-href="remote.href" aria-labelledby="remote-name" aria-describedby="remote-description"><img class="app-icon" src="studioremote/assets/icon.png" width="56" height="56" alt=""><div class="app-copy"><span class="app-category" data-i18n="remote.category">Werk</span><h2 id="remote-name">Studio Remote</h2><p id="remote-description" data-i18n="remote.description">Je Windows-servers en gedeelde RDP-bibliotheek in één overzicht.</p><p class="app-platform" data-i18n="remote.status">Mac · in voorbereiding</p><small class="app-language-note" data-i18n="remote.languageNote"></small><span class="app-action" data-i18n="actions.view">Bekijk app</span></div><div class="app-preview" aria-hidden="true"><img src="studioremote/assets/library-dark.png"  alt="" loading="lazy" decoding="async"></div></a></div></section><section class="studio-shell studio-about" id="studio"><h2 data-i18n="studio.title">Onafhankelijk gemaakt in Nederland.</h2><div><p data-i18n="studio.description">Apps voor verschillende momenten, met aandacht voor een duidelijke bediening. Een vraag over een app? Kies de bijbehorende ondersteuning.</p><a href="mailto:info@debruinstudio.nl" data-i18n="studio.contact">Contact met de studio</a></div></section></main>
+<footer class="studio-footer"><div class="studio-shell"><span>© 2026 de Bruin Studio</span><nav aria-label="Voettekst" data-i18n-aria="global.footerLabel"><a href="/support/" data-i18n-href="links.support" data-i18n="nav.support">Ondersteuning</a><a href="mailto:info@debruinstudio.nl" data-i18n="studio.contact">Contact met de studio</a></nav></div></footer>
+<script src="studio-copy.js?v=20261202-overview61"></script><script src="product-site.js?v=20260830e"></script><script src="studio-overview.js?v=20261202-overview61"></script>
+</body></html>
