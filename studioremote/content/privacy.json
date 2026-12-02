@@ -51,7 +51,8 @@
       "title": "Advertenties, metingen en ondersteuning",
       "paragraphs": [
         "Studio Remote bevat geen advertenties, trackingintegratie of eigen analysetelemetrie- of foutrapportagedienst van de Bruin Studio. Bij een aankoop verwerkt Apple de betaling. De app gebruikt de aankoopstatus om je toegang te bepalen; de Bruin Studio ontvangt via deze app geen betaalkaartgegevens.",
-        "Apple, je besturingssysteem, de synchronisatiedienst en de beheerders van je RDP-omgeving kunnen hun eigen gebruiks-, netwerk- of diagnosegegevens verwerken volgens hun instellingen en beleid. Deel geen wachtwoorden, herstelkopieën of volledige bedrijfsbibliotheken in een supportverzoek. Beperk schermafbeeldingen en logbestanden tot de informatie die nodig is om het probleem uit te leggen."
+        "Apple, je besturingssysteem, de synchronisatiedienst en de beheerders van je RDP-omgeving kunnen hun eigen gebruiks-, netwerk- of diagnosegegevens verwerken volgens hun instellingen en beleid. Deel geen wachtwoorden, herstelkopieën of volledige bedrijfsbibliotheken in een supportverzoek. Beperk schermafbeeldingen en logbestanden tot de informatie die nodig is om het probleem uit te leggen.",
+        "De app houdt de looptijd van de gratis 30 dagen lokaal op je Mac bij. Dit start geen Apple-abonnement en geen automatische afschrijving. Een abonnement dat je later zelf kiest wordt door Apple verwerkt; de app gebruikt de geverifieerde aankoopstatus voor betaald gebruik."
       ]
     },
     {

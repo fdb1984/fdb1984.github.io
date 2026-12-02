@@ -13,11 +13,18 @@ const pages = files(path.join(root,'studioremote'),'.html');
 const read = route => fs.readFileSync(path.join(root,'studioremote',route,'index.html'),'utf8');
 const annual = {nl:/volledige jaarbedrag van €49,99 in één keer/,en:/full €49\.99 annual price is charged upfront in a single payment/,fr:/montant annuel complet de 49,99 € est prélevé en une seule fois/,de:/volle Jahresbetrag von 49,99 € im Voraus in einer Zahlung/};
 const family = {nl:/Gezinsdeling is uitgeschakeld/,en:/Family Sharing is disabled/,fr:/partage familial est désactivé/,de:/Familienfreigabe ist deaktiviert/};
+const localEvaluation = {
+  nl:[/30 dagen/,/eerste start op deze Mac/,/Geen aankoop of Apple-bevestiging nodig/,/geen automatische afschrijving/,/kies je zelf Pro/,/bekijken, exporteren en herstellen/],
+  en:[/30 days/,/first launch on this Mac/,/No purchase or Apple confirmation is required/,/nothing is charged automatically/,/choose Pro/,/Viewing, exporting and recovery/],
+  fr:[/30 jours/,/premier lancement sur ce Mac/,/Aucun achat ni confirmation auprès d’Apple n’est nécessaire/,/aucun montant n’est prélevé automatiquement/,/choisissez Pro/,/Consultation, exportation et restauration/],
+  de:[/30 Tage/,/ersten Öffnen auf diesem Mac/,/weder ein Kauf noch eine Bestätigung bei Apple nötig/,/nichts automatisch abgebucht/,/wähle Pro/,/Anzeigen, Exportieren und Wiederherstellen/]
+};
 for(const lang of Object.keys(routes)) {
-  test(`${lang}: pricing discloses a calendar-month trial and one full upfront annual charge`,()=>{
+  test(`${lang}: pricing discloses automatic local 30 days, voluntary purchase and full upfront annual charge`,()=>{
     const html = read(routes[lang].beschikbaarheid);
     assert.match(html,annual[lang]);
     assert.match(html,family[lang]);
+    for (const required of localEvaluation[lang]) assert.match(html,required);
     assert.ok(html.includes(pricing[lang].trialSub));
     assert.ok(html.includes(pricing[lang].monthlyPrice));
     assert.ok(html.includes(pricing[lang].status));
@@ -42,6 +49,14 @@ for(const lang of Object.keys(routes)) {
     }
   });
 }
+
+test('Studio Remote pages never promise the replaced Apple-confirmed calendar-month introductory trial',()=>{
+  for(const file of pages) {
+    const html=fs.readFileSync(file,'utf8');
+    assert.doesNotMatch(html,/één kalendermaand|one calendar month|un mois calendaire|ein Kalendermonat|geen vaste 30 dagen|not a fixed 30 days|pas une durée fixe de 30 jours|keine festen 30 Tage/,file);
+    assert.doesNotMatch(html,/De proefperiode begint na je bevestiging in de App Store|The trial starts after you confirm in the App Store|L’essai commence après votre confirmation dans l’App Store|Der Test beginnt nach deiner Bestätigung im App Store/,file);
+  }
+});
 
 test('all Studio Remote local links, images and fragment targets resolve',()=>{
   const errors=[];
