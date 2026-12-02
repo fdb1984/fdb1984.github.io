@@ -21,6 +21,7 @@ for(const lang of Object.keys(routes)) {
     assert.ok(html.includes(pricing[lang].trialSub));
     assert.ok(html.includes(pricing[lang].monthlyPrice));
     assert.ok(html.includes(pricing[lang].status));
+    assert.ok(html.includes(pricing[lang].regionNote));
     assert.ok(html.includes(pricing[lang].disclosure));
     assert.ok(html.includes('https://support.apple.com/en-us/118428'));
     assert.ok(!html.includes('apps.apple.com/'));
@@ -97,6 +98,6 @@ test('public pages contain no internal server addresses, private customer identi
     const html=fs.readFileSync(file,'utf8');
     assert.doesNotMatch(html,/\b[A-Za-z0-9._-]+\.(?:intern|local)\b/,file);
     assert.doesNotMatch(html,/-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----|eyJhbGciOi|client_secret\s*[:=]/,file);
-    for(const match of html.matchAll(/\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b/g)) assert.equal(match[0],'support@studioremote.nl',file);
+    for(const match of html.matchAll(/\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b/g)) assert.equal(match[0],'info@debruinstudio.nl',file);
   }
 });
