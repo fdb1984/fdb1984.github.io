@@ -894,7 +894,7 @@
       "slug": "pro-abonnement",
       "category": "Aan de slag",
       "title": "Pro, proefperiode en je abonnement",
-      "summary": "Eén kalendermaand proberen voor gebruikers die volgens Apple in aanmerking komen; daarna maand- of jaarbetaling.",
+      "summary": "Automatisch 30 dagen gratis vanaf de eerste start op deze Mac. Daarna kies je zelf een maand- of jaarabonnement.",
       "sections": [
         {
           "title": "Beschikbaarheid",
@@ -905,9 +905,10 @@
           "bullets": []
         },
         {
-          "title": "Eén kalendermaand gratis proberen",
+          "title": "Automatisch 30 dagen gratis proberen",
           "paragraphs": [
-            "De App Store bepaalt of je in aanmerking komt voor de introductieaanbieding en toont de precieze begin- en einddatum voordat je bevestigt. Eén kalendermaand is geen vaste 30 dagen. Installeren alleen start geen betaald abonnement."
+            "De eerste keer openen op deze Mac start automatisch een lokale proefperiode van 30 dagen. Een aankoop of bevestiging bij Apple is daarvoor niet nodig. Dit is geen Apple-introductieaanbieding en er start geen abonnement. Aan het einde wordt niets afgeschreven en je hoeft niets op te zeggen.",
+            "De app toont hoeveel dagen resteren en de einddatum. De proefperiode staat los van je bibliotheek en die van je collega. Het openen van een andere bibliotheek start geen nieuwe periode. Na afloop blijven bekijken, exporteren en herstellen beschikbaar; voor nieuwe verbindingen en wijzigingen is Pro nodig."
           ],
           "steps": [],
           "bullets": []
@@ -915,9 +916,9 @@
         {
           "title": "Maandelijks of jaarlijks",
           "paragraphs": [
-            "Pro per maand is gepland voor €4,99 per persoon per maand na de proefperiode, met maandelijkse automatische verlenging.",
-            "Pro per jaar is gepland voor €49,99 per persoon per jaar. Na de proefperiode wordt het hele jaarbedrag in één keer vooraf geïncasseerd, daarna eenmaal per jaar bij automatische verlenging. Het jaarabonnement wordt niet in maandelijkse termijnen betaald.",
-            "Apple toont de definitieve lokale prijs en belasting. Pro geeft onbeperkt opgeslagen verbindingen zolang je abonnement actief is. Gezinsdeling is uitgeschakeld. Een collega krijgt door een gedeelde bibliotheek geen abonnement van jou. Een Mac-aankoop belooft geen Windows-licentie."
+            "Je kiest zelf of je na de proefperiode Pro wilt. Er wordt niet automatisch een abonnement afgesloten. Pro per maand is gepland voor €4,99 per persoon per maand vanaf je bevestiging bij Apple, met maandelijkse automatische verlenging.",
+            "Pro per jaar is gepland voor €49,99 per persoon per jaar. Bij je bevestiging wordt het hele jaarbedrag in één keer vooraf geïncasseerd, daarna eenmaal per jaar bij automatische verlenging. Het jaarabonnement wordt niet in maandelijkse termijnen betaald.",
+            "Apple toont de definitieve lokale prijs en belasting voordat je de aankoop bevestigt. Pro geeft onbeperkt opgeslagen verbindingen zolang je abonnement actief is. Gezinsdeling is uitgeschakeld. Een collega krijgt door een gedeelde bibliotheek geen abonnement van jou. Een Mac-aankoop belooft geen Windows-licentie."
           ],
           "steps": [],
           "bullets": []
@@ -925,7 +926,7 @@
         {
           "title": "Beheren of opzeggen",
           "paragraphs": [
-            "Betalen, herstellen en abonnementsbeheer verlopen via Apple. Gebruik hetzelfde Apple-account als waarmee je het abonnement hebt bevestigd. Wil je na de proefperiode niet betalen, zeg dan uiterlijk 24 uur voor het einde op bij Apple.",
+            "Voor de gratis 30 dagen hoef je niets op te zeggen: die periode eindigt zonder afschrijving. Alleen als je zelf een abonnement kiest, verlopen betalen, herstellen en abonnementsbeheer via Apple. Gebruik hetzelfde Apple-account als waarmee je het abonnement hebt bevestigd.",
             "Open op de Mac de App Store, kies je account en open Abonnementen. Daar beheer of beëindig je het abonnement volgens de getoonde voorwaarden. De Bruin Studio vraagt je Apple-wachtwoord en betaalkaartgegevens nooit via support."
           ],
           "steps": [],
