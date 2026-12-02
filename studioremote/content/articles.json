@@ -842,6 +842,96 @@
           "bullets": []
         }
       ]
+    },
+    {
+      "slug": "bibliotheekcode-terugvinden",
+      "category": "Herstel en problemen",
+      "title": "Je opgeslagen bibliotheekcode terugvinden",
+      "summary": "Toon een op deze Mac onthouden code na een nieuwe apparaatcontrole; houd de code persoonlijk en uit screenshots.",
+      "sections": [
+        {
+          "title": "Wanneer dit werkt",
+          "paragraphs": [
+            "Deze functie is beschikbaar vanaf build 57 voor een gekoppelde gedeelde mapbibliotheek waarvan je op deze Mac de oorspronkelijke code automatisch hebt laten bewaren. Een ontgrendelde bibliotheek alleen bewijst niet dat de oorspronkelijke code is bewaard.",
+            "Gebruik alleen je eigen vertrouwde Mac. Sluit een schermdeling of opname af voordat je een geheime code toont."
+          ],
+          "steps": [],
+          "bullets": []
+        },
+        {
+          "title": "De code tijdelijk tonen",
+          "paragraphs": [],
+          "steps": [
+            "Open de bedoelde gedeelde mapbibliotheek in Studio Remote.",
+            "Kies Bibliotheek → Bibliotheekcode tonen….",
+            "Bevestig opnieuw met Touch ID of je Mac-wachtwoord in het systeemvenster. Voer dit wachtwoord niet in een chat of supportbericht in.",
+            "De oorspronkelijke, automatisch bewaarde code verschijnt alleen-lezen. De app kopieert de code niet automatisch naar het klembord.",
+            "Bewaar de code via de goedgekeurde wachtwoordkluis van je organisatie en sluit het venster zodra je klaar bent."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "De code verdwijnt weer",
+          "paragraphs": [
+            "De weergave sluit na 45 seconden. De code wordt ook direct gewist bij het verlaten of sluiten van het venster, bij deactiveren van de app en bij een bibliotheekwissel.",
+            "Is de code niet op deze Mac onthouden, is de veilige opslag niet beschikbaar of annuleer je de apparaatcontrole? Dan toont de app de code niet. Er is geen omweg waarbij een afgeleide ontgrendelsleutel als wachtwoord wordt gebruikt."
+          ],
+          "steps": [],
+          "bullets": []
+        },
+        {
+          "title": "Geen code beschikbaar",
+          "paragraphs": [
+            "Vraag een bevoegde collega die de code nog heeft, of raadpleeg jullie goedgekeurde wachtwoordkluis. De Bruin Studio kan een vergeten code niet uit versleutelde bestanden terughalen. Verwijder de bibliotheek of sleutelhangergegevens niet om dit te proberen te verhelpen.",
+            "Stuur de bibliotheekcode nooit mee in een screenshot, supportbericht of logbestand. Een bibliotheekcode is iets anders dan je serverwachtwoord of een persoonlijk back-upwachtwoord."
+          ],
+          "steps": [],
+          "bullets": []
+        }
+      ]
+    },
+    {
+      "slug": "pro-abonnement",
+      "category": "Aan de slag",
+      "title": "Pro, proefperiode en je abonnement",
+      "summary": "Eén kalendermaand proberen voor gebruikers die volgens Apple in aanmerking komen; daarna maand- of jaarbetaling.",
+      "sections": [
+        {
+          "title": "Beschikbaarheid",
+          "paragraphs": [
+            "De openbare Mac App Store-release wordt voorbereid. De huidige TestFlight-pilot is onbeperkt en bevat geen actieve aankoop. Op deze website kun je geen abonnement afsluiten. De informatie hieronder beschrijft het geplande aanbod voor de openbare release."
+          ],
+          "steps": [],
+          "bullets": []
+        },
+        {
+          "title": "Eén kalendermaand gratis proberen",
+          "paragraphs": [
+            "De App Store bepaalt of je in aanmerking komt voor de introductieaanbieding en toont de precieze begin- en einddatum voordat je bevestigt. Eén kalendermaand is geen vaste 30 dagen. Installeren alleen start geen betaald abonnement."
+          ],
+          "steps": [],
+          "bullets": []
+        },
+        {
+          "title": "Maandelijks of jaarlijks",
+          "paragraphs": [
+            "Pro per maand is gepland voor €4,99 per persoon per maand na de proefperiode, met maandelijkse automatische verlenging.",
+            "Pro per jaar is gepland voor €49,99 per persoon per jaar. Na de proefperiode wordt het hele jaarbedrag in één keer vooraf geïncasseerd, daarna eenmaal per jaar bij automatische verlenging. Het jaarabonnement wordt niet in maandelijkse termijnen betaald.",
+            "Apple toont de definitieve lokale prijs en belasting. Pro geeft onbeperkt opgeslagen verbindingen zolang je abonnement actief is. Gezinsdeling is uitgeschakeld. Een collega krijgt door een gedeelde bibliotheek geen abonnement van jou. Een Mac-aankoop belooft geen Windows-licentie."
+          ],
+          "steps": [],
+          "bullets": []
+        },
+        {
+          "title": "Beheren of opzeggen",
+          "paragraphs": [
+            "Betalen, herstellen en abonnementsbeheer verlopen via Apple. Gebruik hetzelfde Apple-account als waarmee je het abonnement hebt bevestigd. Wil je na de proefperiode niet betalen, zeg dan uiterlijk 24 uur voor het einde op bij Apple.",
+            "Open op de Mac de App Store, kies je account en open Abonnementen. Daar beheer of beëindig je het abonnement volgens de getoonde voorwaarden. De Bruin Studio vraagt je Apple-wachtwoord en betaalkaartgegevens nooit via support."
+          ],
+          "steps": [],
+          "bullets": []
+        }
+      ]
     }
   ]
 }
