@@ -217,3 +217,10 @@ body.product-remote {
 .remote-pricing-status{font-size:.875rem!important;color:var(--muted)!important;margin-top:22px;max-width:850px!important}
 @media(max-width:760px){.remote-price-grid{grid-template-columns:1fr}.remote-price-grid article{padding:24px}.remote-price-grid .remote-price{margin:18px 0}}
 .remote-dialog-image{max-width:550px;margin:0 0 42px}.remote-dialog-image>a{display:inline-block;width:100%;box-shadow:0 18px 40px -20px #000}.remote-dialog-image img{width:100%;height:auto}.remote-dialog-image figcaption{color:var(--muted)}
+.remote-reading{max-width:850px;margin-bottom:56px}
+.remote-reading p,.remote-reading li{overflow-wrap:anywhere}
+.remote-contact-address{font-size:clamp(1.05rem,3vw,1.4rem)}
+.remote-languages{flex-basis:100%;padding-top:17px;border-top:1px solid var(--line);font-size:.875rem}
+.remote-languages a{padding:5px 0;min-height:36px}
+.remote-languages a[aria-current=page]{color:var(--text);font-weight:650;text-decoration:none}
+@media(min-width:761px) and (max-width:1050px){.remote-price-grid{grid-template-columns:1fr 1fr}.remote-price-grid article:first-child{grid-column:1/-1}}

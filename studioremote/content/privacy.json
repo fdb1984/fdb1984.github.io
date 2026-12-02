@@ -50,7 +50,7 @@
     {
       "title": "Advertenties, metingen en ondersteuning",
       "paragraphs": [
-        "De huidige app bevat geen actieve advertentie- of trackingintegratie. In de beoordeelde appbron is geen apart analysetelemetrie- of foutrapportagesysteem van De Bruin Studio aangetroffen. De definitieve Store-privacyinformatie moet overeenkomen met het daadwerkelijke uitgebrachte pakket en de Apple-instellingen.",
+        "Studio Remote bevat geen advertenties, trackingintegratie of eigen analysetelemetrie- of foutrapportagedienst van de Bruin Studio. Bij een aankoop verwerkt Apple de betaling. De app gebruikt de aankoopstatus om je toegang te bepalen; de Bruin Studio ontvangt via deze app geen betaalkaartgegevens.",
         "Apple, je besturingssysteem, de synchronisatiedienst en de beheerders van je RDP-omgeving kunnen hun eigen gebruiks-, netwerk- of diagnosegegevens verwerken volgens hun instellingen en beleid. Deel geen wachtwoorden, herstelkopieën of volledige bedrijfsbibliotheken in een supportverzoek. Beperk schermafbeeldingen en logbestanden tot de informatie die nodig is om het probleem uit te leggen."
       ]
     },
@@ -59,7 +59,7 @@
       "paragraphs": [
         "Je beheert de lokale bibliotheken, gekozen cloudkoppelingen, exports en herstelkopieën. Een lokale site verwijderen is niet automatisch hetzelfde als de bijbehorende iCloud-deling beëindigen of een gedeelde map voor alle collega's verwijderen. Controleer de melding in de app voordat je inhoud verwijdert.",
         "Kopieën op andere apparaten, in exports of in de versiegeschiedenis van je opslagdienst kunnen blijven bestaan. Bewaartermijnen en rechten van collega's moeten daarom ook bij de gekozen opslagdienst en binnen je organisatie worden beheerd.",
-        "Voor vragen over de privacypraktijken van De Bruin Studio wordt bij publicatie een bevestigd contactkanaal opgenomen. Vragen over de inhoud en rechten van een bedrijfsbibliotheek kun je ook richten aan de beheerder van die omgeving."
+        "Stel vragen over de privacypraktijken van de Bruin Studio via support@studioremote.nl. Vragen over de inhoud en rechten van een bedrijfsbibliotheek kun je ook richten aan de beheerder van die omgeving."
       ]
     }
   ]

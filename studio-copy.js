@@ -272,11 +272,15 @@ window.PRODUCT_TRANSLATIONS = (() => {
 (() => {
   const remote = {
     nl:{status:'Mac · openbare release in voorbereiding',promise:'Je servers. Eén helder overzicht.',description:'Een overzichtelijke RDP-app voor Mac. Organiseer verbindingen en werk samen met een gedeelde bibliotheek. Je aanmeldgegevens blijven persoonlijk.',action:'Ontdek Studio Remote'},
-    en:{status:'Mac · public release in preparation',promise:'Your servers. One clear overview.',description:'An organised RDP app for Mac. Keep connections together and collaborate with a shared library. Your sign-in details stay personal.',action:'Explore Studio Remote · in Dutch'},
-    de:{status:'Mac · öffentliche Veröffentlichung in Vorbereitung',promise:'Deine Server. Ein klarer Überblick.',description:'Eine übersichtliche RDP-App für Mac. Verbindungen organisieren und gemeinsam in einer Bibliothek arbeiten. Deine Anmeldedaten bleiben persönlich.',action:'Studio Remote entdecken · auf Niederländisch'},
-    fr:{status:'Mac · sortie publique en préparation',promise:'Vos serveurs. Une vue claire.',description:'Une app RDP claire pour Mac. Organisez vos connexions et travaillez dans une bibliothèque partagée. Vos identifiants restent personnels.',action:'Découvrir Studio Remote · en néerlandais'}
+    en:{status:'Mac · public release in preparation',promise:'Your servers. One clear overview.',description:'An organised RDP app for Mac. Keep connections together and collaborate with a shared library. Your sign-in details stay personal.',action:'Explore Studio Remote'},
+    de:{status:'Mac · öffentliche Veröffentlichung in Vorbereitung',promise:'Deine Server. Ein klarer Überblick.',description:'Eine übersichtliche RDP-App für Mac. Verbindungen organisieren und gemeinsam in einer Bibliothek arbeiten. Deine Anmeldedaten bleiben persönlich.',action:'Studio Remote entdecken'},
+    fr:{status:'Mac · sortie publique en préparation',promise:'Vos serveurs. Une vue claire.',description:'Une app RDP claire pour Mac. Organisez vos connexions et travaillez dans une bibliothèque partagée. Vos identifiants restent personnels.',action:'Découvrir Studio Remote'}
   };
-  for(const [language,copy] of Object.entries(remote)) window.PRODUCT_TRANSLATIONS[language].remote=copy;
+  for(const [language,copy] of Object.entries(remote)) {
+    copy.href=`/studioremote/${language === 'nl' ? '' : `${language}/`}`;
+    copy.supportHref=({nl:'/studioremote/support/',en:'/studioremote/en/support/',de:'/studioremote/de/hilfe/',fr:'/studioremote/fr/aide/'})[language];
+    window.PRODUCT_TRANSLATIONS[language].remote=copy;
+  }
 })();
 
 // Keep the full app family visible in every studio language.
