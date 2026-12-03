@@ -4,12 +4,13 @@
 
 ## DroneGlance — dronekaarten begrijpen
 
-DroneGlance voor iPhone en Android is vanaf versie 1.0.6 in het Nederlands en Engels te gebruiken; de winkeluitgave blijft Nederland en België. Eén ondersteund land is gratis met advertenties; optioneel Premium biedt alle op het platform ondersteunde landen zonder advertenties. De app brengt beschikbare dronezones, bronvoorwaarden en weer rond een gekozen plek samen. De brondekking verschilt per land, appversie en platform. Een lege kaart is geen vliegtoestemming.
+DroneGlance voor iPhone en Android is vanaf versie 1.0.6 in het Nederlands en Engels te gebruiken. De productpagina vermeldt de actuele downloadlanden. Eén ondersteund land is gratis met advertenties; optioneel Premium biedt alle op het platform ondersteunde landen zonder advertenties. De app brengt beschikbare dronezones, bronvoorwaarden en weer rond een gekozen plek samen. De brondekking verschilt per land, appversie en platform. Een lege kaart is geen vliegtoestemming.
 
 Premium kost in Nederland en België €1,99 per maand of €9,99 per jaar; het jaarbedrag wordt in één keer betaald. Een zelf gekocht abonnement verlengt automatisch totdat het wordt opgezegd. De winkel toont de actuele prijs vóór bevestiging. Premium maakt de vluchtregels niet ruimer.
 
 - [DroneGlance](https://debruinstudio.nl/droneatlas/): wat de app doet, downloads en kosten.
 - [DroneGlance in English](https://debruinstudio.nl/droneatlas/en.html): place check, platform-specific map coverage, free access, Premium and English FAQ.
+- [Where can I fly a drone under 250 grams?](https://debruinstudio.nl/droneatlas/flying-under-250g.html): pre-flight steps in English and official Dutch and Belgian map guidance.
 - [Waar mag ik vliegen met mijn drone?](https://debruinstudio.nl/droneatlas/waar-mag-ik-vliegen.html): praktische controle voor Nederland en België, met links naar autoriteiten. De sectie Op reis legt uit welke bronlanden iPhone en Android ondersteunen en hoe Premium per maand of per jaar werkt.
 - [Veelgestelde vragen](https://debruinstudio.nl/droneatlas/faq.html): kleuren, brondekking, updates, locatie, weer en abonnement.
 - [Hulp en contact](https://debruinstudio.nl/droneatlas/support.html): hulp bij gebruik, aankoop en herstel.

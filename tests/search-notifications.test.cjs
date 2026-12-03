@@ -54,12 +54,12 @@ test('a rejected API request is not reported as submitted', async () => {
 });
 
 
-test('DroneGlance localized landings, guide and FAQ plus studio root are eligible, assets and unknown routes are not', () => {
+test('DroneGlance localized landings, guides and FAQ plus studio root are eligible, assets and unknown routes are not', () => {
   assert.deepEqual(buildURLList(['index.html', 'droneatlas/index.html', 'droneatlas/en.html', 'droneatlas/faq.html',
-    'droneatlas/waar-mag-ik-vliegen.html', 'droneatlas/privacy.html', 'droneatlas/faq.html',
+    'droneatlas/waar-mag-ik-vliegen.html', 'droneatlas/flying-under-250g.html', 'droneatlas/privacy.html', 'droneatlas/faq.html',
     'droneatlas/icon.png', 'llms.txt', 'robots.txt', 'droneatlas/unknown.html', 'droneatlas/../private.html']), [
     'https://debruinstudio.nl/', 'https://debruinstudio.nl/droneatlas/', 'https://debruinstudio.nl/droneatlas/en.html',
     'https://debruinstudio.nl/droneatlas/faq.html', 'https://debruinstudio.nl/droneatlas/waar-mag-ik-vliegen.html',
-    'https://debruinstudio.nl/droneatlas/privacy.html'
+    'https://debruinstudio.nl/droneatlas/flying-under-250g.html', 'https://debruinstudio.nl/droneatlas/privacy.html'
   ]);
 });

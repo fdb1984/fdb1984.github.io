@@ -13,6 +13,7 @@ const publicPages = new Map([
   ['droneatlas/en.html', '/droneatlas/en.html'],
   ['droneatlas/faq.html', '/droneatlas/faq.html'],
   ['droneatlas/waar-mag-ik-vliegen.html', '/droneatlas/waar-mag-ik-vliegen.html'],
+  ['droneatlas/flying-under-250g.html', '/droneatlas/flying-under-250g.html'],
   ['droneatlas/support.html', '/droneatlas/support.html'],
   ['droneatlas/privacy.html', '/droneatlas/privacy.html'],
   ['droneatlas/privacy-android.html', '/droneatlas/privacy-android.html'],
