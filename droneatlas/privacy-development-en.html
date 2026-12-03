@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#07090b">
   <meta name="robots" content="noindex,follow">
   <title>Privacy policy · DroneGlance for iPhone and Android</title>
-  <meta name="description" content="Privacy for DroneGlance 1.0.6 on iPhone and Android, including the version-specific location and map requests from Android versions 1.0.7 and 1.0.8.">
+  <meta name="description" content="Privacy for DroneGlance on iPhone and Android from version 1.0.6, with version-specific details about location and map requests.">
   <link rel="canonical" href="https://debruinstudio.nl/droneatlas/privacy-development-en.html">
   <link rel="icon" href="icon.png">
   <link rel="stylesheet" href="../product-site.css?v=20260830e">
@@ -26,8 +26,8 @@
         <p class="eyebrow">Privacy · iPhone and Android</p>
         <h1>Privacy in DroneGlance.</h1>
         <p class="intro">Your drone profile and saved places are stored on your device. Maps, searches, weather, purchases and advertising involve the providers explained below.</p>
-        <p class="date">Android details updated on <time datetime="2026-12-03">3 December 2026</time></p>
-        <p><strong>This policy describes version 1.0.6 on iPhone and Android, including version-specific changes from DroneGlance 1.0.7 and 1.0.8 on Android.</strong> The earlier Dutch policies are archived for <a href="privacy-105.html" lang="nl">iPhone through 1.0.5</a> and <a href="privacy-android-105.html" lang="nl">Android through 1.0.5</a>.</p>
+        <p class="date">Policy updated on <time datetime="2026-12-03">3 December 2026</time></p>
+        <p><strong>This policy describes DroneGlance for iPhone and Android from version 1.0.6. Changes in newer releases are described by app version below.</strong> The earlier Dutch policies are archived for <a href="privacy-105.html" lang="nl">iPhone through 1.0.5</a> and <a href="privacy-android-105.html" lang="nl">Android through 1.0.5</a>.</p>
         <p>DroneGlance is made by <strong>de Bruin Studio</strong>. The free version of version 1.0.6 uses one supported country with advertising. Premium is optional and removes advertising. For advertising, we use Google AdMob and Google User Messaging Platform. Read <a href="https://business.safety.google/privacy/">how Google processes personal information</a> and <a href="#advertising">our advertising explanation</a>.</p>
         <nav class="drone-faq-topics" aria-label="Privacy topics">
           <a href="#local">On your device</a>
@@ -63,12 +63,16 @@
         <p>Apple Weather receives your selected coordinates through WeatherKit to provide a forecast. If Apple Weather is unavailable, the app requests a forecast directly from MET Norway using coordinates limited to four decimal places. This still identifies a precise place. Your drone profile is not included.</p>
         <p>MET Norway receives your IP address and logs the request, which can contain coordinates. Its <a href="https://api.met.no/doc/TermsOfService">API terms</a> describe access logs stored in Norway; its <a href="https://www.met.no/en/About-us/privacy">privacy policy</a> explains the processing. The app identifies the weather provider and time, caches forecasts, and updates this weather feature while you use the app.</p>
 
-        <h3>The source countries in this version</h3>
-        <p>The iPhone version connects to source maps for <strong>the Netherlands, Belgium, Germany, Denmark, Finland, France, Luxembourg, Portugal, Spain, Sweden and Switzerland</strong>. Source availability differs by country. The wider country directory is not a promise of connected source maps for every listed country.</p>
+        <h3>Map providers in iPhone version 1.0.6</h3>
+        <p>iPhone version 1.0.6 connects to source maps for <strong>the Netherlands, Belgium, Germany, Denmark, Finland, France, Luxembourg, Portugal, Spain, Sweden and Switzerland</strong>. Source availability differs by country. The wider country directory is not a promise of connected source maps for every listed country.</p>
         <p>For the Netherlands, Finland, Portugal and Sweden, the app downloads a published national file without including your selected map area. For Belgium, Germany, Denmark, France, Luxembourg, Spain and Switzerland, requests contain the small map area around your selected spot. Spain uses ENAIRE servAIS. The providers and their network suppliers receive the connection information, including an IP address.</p>
         <p>For the Netherlands, the app checks the Ministry of Infrastructure and Water Management’s publication on <a href="https://www.veiligdronevliegen.nl/voordat-je-gaat-vliegen/waar-kan-ik-vliegen">Veilig drone vliegen</a> and downloads the linked file from the ministry’s public Amazon Web Services S3 storage. The ministry’s website and Amazon Web Services receive technical connection information. This file request does not include your selected coordinates or drone profile.</p>
         <p>For Belgium, requests also cover publicly published Belgian NOTAM areas for the requested area and time. Additional public area conditions are retrieved through the map’s guest access, without a personal pilot account. Those requests may identify the relevant area. Your profile and collection of saved places are not submitted.</p>
-        <p>For other countries, this version does not download zone maps or conditions. You can open the authority’s information yourself. The app identifies its connected sources; their own policies govern their request logs and further processing.</p>
+        <p>For countries without a connected source, the app does not download zone maps or conditions. You can open the authority’s information yourself. The app identifies its connected sources; their own policies govern their request logs and further processing.</p>
+
+        <h3 id="ios-austria-108">Austrian map file from DroneGlance 1.0.8 on iPhone</h3>
+        <p>When you check a place in Austria while using the app, DroneGlance requests the <a href="https://www.austrocontrol.at/luftfahrtbehoerde/lizenzen__bewilligungen/drohnen/geografische_zonen">official publication table and national drone-zone ZIP file</a> directly from Austro Control as needed. Austro Control and its network providers receive technical connection information such as your IP address.</p>
+        <p>These requests do not include your chosen coordinates or map area, drone profile, planned flight date, time or height. The app temporarily caches the zone data on your device. It does not update this source in the background. See <a href="https://www.austrocontrol.at/datenschutzerklaerung">Austro Control’s privacy policy</a>.</p>
 
         <h3>Existing trial data and Apple purchases</h3>
         <p>The timing record for a still-valid earlier trial is kept in the device’s non-synchronising Keychain. It is not sent to de Bruin Studio or synchronised through iCloud by the app. The record can remain after deleting and reinstalling on the same device. Version 1.0.6 does not create a new trial record when you start.</p>
@@ -119,6 +123,10 @@
           <li>Sweden: LFV (<code>dronechart.lfv.se</code>). <a href="https://daim.lfv.se/echarts/dronechart/API/">Dronechart data specification</a>.</li>
         </ul>
         <p>The providers may retain connection and request data to operate and secure their services, diagnose errors or produce usage statistics. A stored or hashed map request is not automatically anonymous.</p>
+
+        <h3 id="android-austria-109">Austrian map file from DroneGlance 1.0.9 on Android</h3>
+        <p>When you check a place in Austria while using the app, DroneGlance requests the <a href="https://www.austrocontrol.at/luftfahrtbehoerde/lizenzen__bewilligungen/drohnen/geografische_zonen">official publication table and national drone-zone ZIP file</a> directly from Austro Control as needed. Austro Control and its network providers receive technical connection information such as your IP address.</p>
+        <p>These requests do not include your chosen coordinates or map area, drone profile, planned flight date, time or height. The app temporarily caches the zone data on your device. It does not update this source in the background. See <a href="https://www.austrocontrol.at/datenschutzerklaerung">Austro Control’s privacy policy</a>.</p>
 
         <h3>Existing trial data, review access and Google Play</h3>
         <p>A still-valid earlier trial uses the existing local timing record and clock checks. Those records are not sent to de Bruin Studio. Clearing Android app data or reinstalling can erase them. Version 1.0.6 does not start a new trial.</p>
