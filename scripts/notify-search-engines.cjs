@@ -10,6 +10,7 @@ const endpoint = 'https://api.indexnow.org/indexnow';
 const publicPages = new Map([
   ['index.html', '/'],
   ['droneatlas/index.html', '/droneatlas/'],
+  ['droneatlas/en.html', '/droneatlas/en.html'],
   ['droneatlas/faq.html', '/droneatlas/faq.html'],
   ['droneatlas/waar-mag-ik-vliegen.html', '/droneatlas/waar-mag-ik-vliegen.html'],
   ['droneatlas/support.html', '/droneatlas/support.html'],
