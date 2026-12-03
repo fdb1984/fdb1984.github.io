@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#07090b">
   <meta name="robots" content="noindex,follow">
-  <title>Privacy policy · DroneGlance 1.0.6</title>
-  <meta name="description" content="Privacy information for DroneGlance 1.0.6: iPhone and Android, locations, maps, weather, purchases and advertising choices.">
+  <title>Privacy policy · DroneGlance for iPhone and Android</title>
+  <meta name="description" content="Privacy for DroneGlance 1.0.6 on iPhone and Android, with the system location button and additional map providers from version 1.0.7 on Android.">
   <link rel="canonical" href="https://debruinstudio.nl/droneatlas/privacy-development-en.html">
   <link rel="icon" href="icon.png">
   <link rel="stylesheet" href="../product-site.css?v=20260830e">
@@ -23,11 +23,11 @@
   <main id="main" class="drone-legal" data-policy-version="1.0.6">
     <div class="shell">
       <header>
-        <p class="eyebrow">Privacy · Version 1.0.6</p>
+        <p class="eyebrow">Privacy · iPhone and Android</p>
         <h1>Privacy in DroneGlance.</h1>
         <p class="intro">Your drone profile and saved places are stored on your device. Maps, searches, weather, purchases and advertising involve the providers explained below.</p>
-        <p class="date">Updated on <time datetime="2026-11-26">26 November 2026</time></p>
-        <p><strong>This policy describes version 1.0.6.</strong> It does not state when that version is available in your store. The earlier Dutch policies are archived for <a href="privacy-105.html" lang="nl">iPhone through 1.0.5</a> and <a href="privacy-android-105.html" lang="nl">Android through 1.0.5</a>.</p>
+        <p class="date">Android details updated on <time datetime="2026-12-03">3 December 2026</time></p>
+        <p><strong>This policy describes version 1.0.6 on iPhone and Android, including changes in DroneGlance 1.0.7 on Android.</strong> The earlier Dutch policies are archived for <a href="privacy-105.html" lang="nl">iPhone through 1.0.5</a> and <a href="privacy-android-105.html" lang="nl">Android through 1.0.5</a>.</p>
         <p>DroneGlance is made by <strong>de Bruin Studio</strong>. The free version of version 1.0.6 uses one supported country with advertising. Premium is optional and removes advertising. For advertising, we use Google AdMob and Google User Messaging Platform. Read <a href="https://business.safety.google/privacy/">how Google processes personal information</a> and <a href="#advertising">our advertising explanation</a>.</p>
         <nav class="drone-faq-topics" aria-label="Privacy topics">
           <a href="#local">On your device</a>
@@ -78,6 +78,9 @@
 
       <section aria-labelledby="android">
         <h2 id="android">Android: maps, weather, sources and purchases</h2>
+        <h3 id="android-device-location-107">Using your device location from DroneGlance 1.0.7</h3>
+        <p>On Android 17 and later, the Android location button lets you share your precise location for the app session. When you use the button and allow access, DroneGlance requests one current position to check the rules around your flight spot. On older Android versions, the standard Android permission dialog handles location access while you use the app. You can also search or select a point on the map.</p>
+
         <h3>Device geocoding and Photon</h3>
         <p>Address searches and identification of your selected place use your Android device’s geocoding service. It may process your search text or selected coordinates over the internet. Its provider depends on the device and Android installation; it is not a search server operated by de Bruin Studio.</p>
         <p>If that service gives no result, fails or does not respond, the app tries Photon by komoot. Photon then receives your search text or the exact coordinates used to identify a place, together with your IP address. You do not need a personal komoot account. The provider may keep request logs to operate its service; see the <a href="https://photon.komoot.io/">public Photon service</a>.</p>
@@ -91,10 +94,21 @@
         <p>The Android app requests forecasts directly from MET Norway. A request contains the coordinates of your selected spot, limited to four decimal places. This remains a precise location. It does not include your drone profile or collection of saved places.</p>
         <p>MET receives your IP address and logs requests that can contain coordinates in Norway, as explained in its <a href="https://api.met.no/doc/TermsOfService">API terms</a> and <a href="https://www.met.no/en/About-us/privacy">privacy policy</a>. Forecasts are temporarily cached on your device and updated while you use the app. This weather feature does not run background forecast updates.</p>
 
-        <h3>Three connected source countries</h3>
-        <p>This Android version connects to source maps for <strong>the Netherlands, Belgium and Germany</strong>. It does not download the additional iPhone source countries.</p>
+        <h3>Map providers from Android version 1.0.6</h3>
+        <p>Android version 1.0.6 connects to source maps for <strong>the Netherlands, Belgium and Germany</strong>.</p>
         <p>For the Netherlands, it checks the Ministry’s <a href="https://www.veiligdronevliegen.nl/voordat-je-gaat-vliegen/waar-kan-ik-vliegen">Veilig drone vliegen publication</a> and downloads the linked national file from public Amazon Web Services S3 storage. The ministry’s website and Amazon Web Services receive technical connection information, including your IP address. The file request contains no selected coordinates or drone profile.</p>
         <p>For Belgium, the official sources receive the small map area and requested time window for drone zones and Belgian NOTAM areas. Additional public area conditions use Droneguide guest access, without a personal pilot account. For Germany, the dipul service on uas-betrieb.de receives the small map area around your selected spot. These requests do not submit your drone profile or collection of saved places.</p>
+
+        <h3 id="android-regional-107">Additional map providers from Android version 1.0.7</h3>
+        <p>When you check a place in Denmark, France, Luxembourg, Spain or Switzerland, the app requests drone zones directly from the relevant provider below. The request contains the coordinates of the corners of a small map area around the place and identifies the map layer. The provider and its network suppliers also receive connection information, including your IP address.</p>
+        <p>The area can indicate where you are if you use your current position. These drone-zone requests do not include the exact selected point as a separate field, your drone profile, planned flight time or height, your list of saved places or purchase information.</p>
+        <ul>
+          <li>Denmark: Trafikstyrelsen via Esri ArcGIS Online (<code>services-eu1.arcgis.com</code>). <a href="https://dronezoner.eu/API/">Drone zone source</a>.</li>
+          <li>France: DGAC via IGN’s Géoplateforme (<code>data.geopf.fr</code>). <a href="https://cartes.gouv.fr/catalogue/dataset/DGAC_RESTRICTIONS-UAS">UAS restriction dataset</a>.</li>
+          <li>Luxembourg: Direction de l’aviation civile via Géoportail Luxembourg (<code>features.geoportail.lu</code>). <a href="https://dac.gouvernement.lu/fr/drones/geozones.html">UAS geographical zones</a>.</li>
+          <li>Spain: ENAIRE servAIS (<code>servais.enaire.es</code>). <a href="https://aip.enaire.es/aip/UAS-en.html">Official UAS geographical zones service</a>.</li>
+          <li>Switzerland: FOCA/BAZL via swisstopo’s federal geoportal (<code>api3.geo.admin.ch</code>). <a href="https://opendata.swiss/en/dataset/geografische-uas-gebiete-der-schweiz">UAS geographical zones dataset</a>.</li>
+        </ul>
         <p>The providers may retain connection and request data to operate and secure their services, diagnose errors or produce usage statistics. A stored or hashed map request is not automatically anonymous.</p>
 
         <h3>Existing trial data, review access and Google Play</h3>
@@ -143,7 +157,7 @@
       <section aria-labelledby="contact">
         <h2 id="contact">Contact</h2>
         <p>DroneGlance is made by de Bruin Studio. Email <a href="mailto:info@debruinstudio.nl">info@debruinstudio.nl</a> with questions about this privacy policy.</p>
-        <p>For historical Dutch policies through version 1.0.5, see <a href="privacy-105.html" lang="nl">iPhone privacy</a> or <a href="privacy-android-105.html" lang="nl">Android privacy</a>. This English policy describes version 1.0.6 for iPhone and Android. It does not change the availability of an earlier store version.</p>
+        <p>For historical Dutch policies through version 1.0.5, see <a href="privacy-105.html" lang="nl">iPhone privacy</a> or <a href="privacy-android-105.html" lang="nl">Android privacy</a>.</p>
       </section>
     </div>
   </main>
