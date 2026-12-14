@@ -51,6 +51,21 @@ for (const language of ['nl', 'en', 'de']) {
     assert.match(copy[language].preview, /2\.5.*App Store/);
     assert.ok(html.includes(`data-i18n="preview">${copy[language].preview}</small>`));
   });
+
+  test(`${language}: iPad orientation copy agrees with the static page and preserves the screensaver requirement`, () => {
+    const route = language === 'nl' ? 'homescreen/index.html' : `homescreen/${language}/index.html`;
+    const html = fs.readFileSync(path.join(root, route), 'utf8');
+    const orientations = { nl: ['staand', 'liggend'], en: ['portrait', 'landscape'], de: ['Hoch-', 'Querformat'] };
+    const idleConditions = { nl: 'liggende iPad aan de stroom', en: 'plugged-in iPad in landscape', de: 'iPad im Querformat am Strom' };
+    const { trust, faq, gallery } = copy[language];
+    for (const value of [trust.oneText, faq.ipadAnswer]) {
+      for (const orientation of orientations[language]) assert.ok(value.includes(orientation));
+    }
+    assert.ok(html.includes(`data-i18n="trust.oneText">${trust.oneText}</span>`));
+    assert.ok(html.includes(`data-i18n="faq.ipadAnswer">${faq.ipadAnswer}</p>`));
+    assert.ok(gallery.idleText.includes(idleConditions[language]));
+    assert.ok(html.includes(`data-i18n="gallery.idleText">${gallery.idleText}</small>`));
+  });
 }
 
 test('every product localization has the same translation keys', () => {

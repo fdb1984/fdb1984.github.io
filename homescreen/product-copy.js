@@ -25,7 +25,7 @@
         noteOneTitle: "Woning in beeld", noteOneText: "Weer, klimaat en favorieten.", noteTwoTitle: "Direct bedienen", noteTwoText: "Lampen, scènes en klimaat."
       },
       trust: {
-        oneTitle: "Gemaakt voor iPad", oneText: "Een vast dashboard in liggende weergave",
+        oneTitle: "Gemaakt voor iPad", oneText: "Een vast dashboard, staand of liggend",
         twoTitle: "Snel op iPhone", twoText: "Favorieten en zoeken binnen handbereik",
         threeTitle: "HomeKit blijft de basis", threeText: "Geen apart account of eigen woningcloud"
       },
@@ -74,7 +74,7 @@
         purposeQuestion: "Wat is HomeScreen for HomeKit?",
         purposeAnswer: "HomeScreen for HomeKit is een dashboard en bedieningsapp voor iPad en iPhone van de Bruin Studio. Je ziet tijd, weer en woningstatus en bedient je geselecteerde lampen, scènes en accessoires. De app gebruikt je bestaande woning in Apple Woning; het is geen vervanging voor het inrichten van HomeKit of het maken van automatiseringen.",
         ipadQuestion: "Kan ik van mijn iPad een HomeKit-bedienpaneel maken?",
-        ipadAnswer: "Ja. Plaats een compatibele iPad op tafel of aan de muur en kies welke kamers, scènes en apparaten zichtbaar zijn. Het dashboard is bedoeld voor liggend gebruik op iPad en ondersteunt Begeleide toegang. Op iPhone kun je het ook staand gebruiken. Controleer de actuele apparaat- en systeemvereisten in de App Store.",
+        ipadAnswer: "Ja. Plaats een compatibele iPad op tafel of aan de muur en kies welke kamers, scènes en apparaten zichtbaar zijn. Vanaf HomeScreen 2.6 kun je het dashboard op iPad zowel staand als liggend gebruiken. Begeleide toegang wordt ondersteund. Op iPhone kun je het ook staand gebruiken. Controleer de actuele apparaat- en systeemvereisten in de App Store.",
         devicesQuestion: "Werkt HomeScreen met mijn lampen, Shelly's of andere slimme apparaten?",
         devicesAnswer: "HomeScreen leest apparaten en scènes die in je Apple Woning beschikbaar zijn. Een apparaat moet via HomeKit of een geschikte bridge aan die woning zijn toegevoegd. Alleen een account bij bijvoorbeeld Hue, Shelly of Home Assistant is niet voldoende. De beschikbare bediening hangt af van wat het apparaat via HomeKit doorgeeft; probeer dit met je eigen woning tijdens de proefperiode.",
         carplayQuestion: "Kan ik HomeKit-scènes vanuit CarPlay starten?",
@@ -107,7 +107,7 @@
         noteOneTitle: "Your home at a glance", noteOneText: "Weather, climate and favourites.", noteTwoTitle: "Control it directly", noteTwoText: "Lights, scenes and climate."
       },
       trust: {
-        oneTitle: "Made for iPad", oneText: "A fixed dashboard in landscape",
+        oneTitle: "Made for iPad", oneText: "A fixed dashboard in portrait or landscape",
         twoTitle: "Fast on iPhone", twoText: "Favourites and search within reach",
         threeTitle: "HomeKit stays the foundation", threeText: "No separate account or proprietary home cloud"
       },
@@ -156,7 +156,7 @@
         purposeQuestion: "What is HomeScreen for HomeKit?",
         purposeAnswer: "HomeScreen for HomeKit is an iPad and iPhone dashboard and control app by de Bruin Studio. See time, weather and home status, and control your selected lights, scenes and accessories. It uses your existing home in Apple's Home app; it does not replace HomeKit setup or automation editing.",
         ipadQuestion: "Can I turn my iPad into a HomeKit control panel?",
-        ipadAnswer: "Yes. Place a compatible iPad on a table or wall and choose which rooms, scenes and devices appear. The iPad dashboard is designed for landscape use and supports Guided Access. On iPhone, you can also use portrait mode. Check the App Store for current device and system requirements.",
+        ipadAnswer: "Yes. Place a compatible iPad on a table or mount it on a wall, then choose which rooms, scenes and devices appear. From HomeScreen 2.6, the iPad dashboard works in both portrait and landscape. Guided Access is supported. On iPhone, you can also use portrait mode. Check the App Store for current device and system requirements.",
         devicesQuestion: "Does HomeScreen work with my lights, Shelly devices or other smart devices?",
         devicesAnswer: "HomeScreen reads devices and scenes available in your Apple Home. A device must be added to that home through HomeKit or a suitable bridge. An account with Hue, Shelly or Home Assistant alone is not enough. Available controls depend on what the device exposes through HomeKit; check your own home during the trial.",
         carplayQuestion: "Can I run HomeKit scenes from CarPlay?",
@@ -189,7 +189,7 @@
         noteOneTitle: "Zuhause im Blick", noteOneText: "Wetter, Klima und Favoriten.", noteTwoTitle: "Direkt bedienen", noteTwoText: "Licht, Szenen und Klima."
       },
       trust: {
-        oneTitle: "Für das iPad gemacht", oneText: "Ein festes Dashboard im Querformat",
+        oneTitle: "Für das iPad gemacht", oneText: "Ein festes Dashboard im Hoch- oder Querformat",
         twoTitle: "Schnell auf dem iPhone", twoText: "Favoriten und Suche griffbereit",
         threeTitle: "HomeKit bleibt die Basis", threeText: "Kein separates Konto und keine eigene Zuhause-Cloud"
       },
@@ -238,7 +238,7 @@
         purposeQuestion: "Was ist HomeScreen for HomeKit?",
         purposeAnswer: "HomeScreen for HomeKit ist eine Dashboard- und Steuerungs-App für iPad und iPhone von de Bruin Studio. Sie zeigt Uhrzeit, Wetter und Hausstatus und steuert ausgewählte Lampen, Szenen und Geräte. Die App nutzt dein vorhandenes Zuhause in Apples Home-App; sie ersetzt weder die HomeKit-Einrichtung noch das Bearbeiten von Automationen.",
         ipadQuestion: "Kann ich mein iPad als HomeKit-Bedienpanel nutzen?",
-        ipadAnswer: "Ja. Stelle ein kompatibles iPad auf den Tisch oder befestige es an der Wand und wähle die sichtbaren Räume, Szenen und Geräte. Das iPad-Dashboard ist für das Querformat ausgelegt und unterstützt den geführten Zugriff. Auf dem iPhone kannst du auch das Hochformat nutzen. Aktuelle Geräte- und Systemanforderungen findest du im App Store.",
+        ipadAnswer: "Ja. Stelle ein kompatibles iPad auf den Tisch oder befestige es an der Wand und wähle die sichtbaren Räume, Szenen und Geräte. Ab HomeScreen 2.6 kannst du das iPad-Dashboard im Hoch- und Querformat nutzen. Der geführte Zugriff wird unterstützt. Auf dem iPhone kannst du auch das Hochformat nutzen. Aktuelle Geräte- und Systemanforderungen findest du im App Store.",
         devicesQuestion: "Funktioniert HomeScreen mit meinen Lampen, Shelly-Geräten oder anderen smarten Geräten?",
         devicesAnswer: "HomeScreen liest Geräte und Szenen, die in deinem Apple-Zuhause verfügbar sind. Ein Gerät muss über HomeKit oder eine geeignete Bridge hinzugefügt sein. Ein Konto bei Hue, Shelly oder Home Assistant allein reicht nicht aus. Die Bedienmöglichkeiten hängen davon ab, was das Gerät über HomeKit bereitstellt. Prüfe dein eigenes Zuhause im Testzeitraum.",
         carplayQuestion: "Kann ich HomeKit-Szenen über CarPlay starten?",
