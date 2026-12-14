@@ -92,7 +92,7 @@ for language, text in translations.items():
         node.text = '\n' + json.dumps(schema, ensure_ascii=False, indent=2) + '\n'
     for node in document.xpath('//script[@src]'):
         node.getparent().remove(node)
-    for source in ('/migrainemaatje/product-copy.js?v=20261116-conversion', '/product-site.js?v=20261116-guide'):
+    for source in ('/migrainemaatje/product-copy.js?v=20261214-languages', '/product-site.js?v=20261116-guide'):
         etree.SubElement(body, 'script', src=source)
     target = root / routes[language].lstrip('/') / 'index.html'
     target.parent.mkdir(parents=True, exist_ok=True)
