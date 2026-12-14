@@ -61,7 +61,8 @@ for (const language of ['nl', 'en', 'de']) {
     for (const value of [trust.oneText, faq.ipadAnswer]) {
       for (const orientation of orientations[language]) assert.ok(value.includes(orientation));
     }
-    assert.ok(html.includes(`data-i18n="trust.oneText">${trust.oneText}</span>`));
+    const overview = html.split('id="overview">')[1].split("</section>")[0];
+    assert.ok(overview.includes(`data-i18n="trust.oneText">${trust.oneText}</small>`));
     assert.ok(html.includes(`data-i18n="faq.ipadAnswer">${faq.ipadAnswer}</p>`));
     assert.ok(gallery.idleText.includes(idleConditions[language]));
     assert.ok(html.includes(`data-i18n="gallery.idleText">${gallery.idleText}</small>`));
