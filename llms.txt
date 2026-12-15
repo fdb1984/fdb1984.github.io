@@ -7,6 +7,7 @@
 DroneGlance voor iPhone en Android is vanaf versie 1.0.6 in het Nederlands en Engels te gebruiken. De productpagina vermeldt de actuele downloadlanden. Eén ondersteund land is gratis met advertenties; optioneel Premium biedt alle op het platform ondersteunde landen zonder advertenties. De app brengt beschikbare dronezones, bronvoorwaarden en weer rond een gekozen plek samen. De brondekking verschilt per land, appversie en platform. Een lege kaart is geen vliegtoestemming.
 
 Vanaf versie 1.0.10 hebben iPhone en Android dezelfde [13 kaartlanden](https://debruinstudio.nl/droneatlas/#landen), inclusief Oostenrijk en Slovenië. De app is via de winkels in [11 landen te downloaden](https://debruinstudio.nl/droneatlas/#beschikbaarheid).
+De [keuzehulp voor een bestemming](https://debruinstudio.nl/droneatlas/#landen) vergelijkt het vaste thuisland met het land van de vliegplek. Voor de [overige 15 EU-landen](https://debruinstudio.nl/droneatlas/#country-guides) staan externe verwijzingen klaar. Premium voegt daar geen kaartdekking toe. De [Engelse landengids](https://debruinstudio.nl/droneatlas/en.html#country-guides) bevat dezelfde bronnen.
 
 Premium kost in Nederland en België €1,99 per maand of €9,99 per jaar; het jaarbedrag wordt in één keer betaald. Een zelf gekocht abonnement verlengt automatisch totdat het wordt opgezegd. De winkel toont de actuele prijs vóór bevestiging. Premium maakt de vluchtregels niet ruimer.
 
