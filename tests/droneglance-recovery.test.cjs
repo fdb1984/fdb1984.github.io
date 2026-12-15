@@ -20,3 +20,24 @@ test('Dutch recovery guidance matches the FAQ read by search engines', () => {
 test('English guidance covers pending, active and failed checks', () => {
   assert.match(help('en').answer, /pending.*don’t buy Premium again.*same store account.*restore.*verification fails.*don’t buy again.*Leave out payment details/);
 });
+
+test('Direct links reveal just the requested FAQ on load and hash changes', () => {
+  for (const page of ['index', 'en', 'support', 'faq']) assert.match(read(page), /defer src="faq-links\.js"/);
+  const target = { tagName: 'DETAILS', open: false, scrollIntoView() { assert.equal(this.open, true); } };
+  const location = {hash:'#faq-premium-status'};
+  let navigate;
+  require('node:vm').runInNewContext(fs.readFileSync(path.join(__dirname, '../droneatlas/faq-links.js'), 'utf8'), {
+    location, window: { addEventListener(event, handler) { assert.equal(event, 'hashchange'); navigate = handler; } },
+    document: { getElementById(id) { return id === 'faq-missing' ? null : target; } }
+  });
+  assert.equal(target.open, true);
+  target.open = false;
+  for (const hash of ['', '#country-guides', '#map-sources', '#faq-missing']) {
+    location.hash = hash;
+    navigate();
+    assert.equal(target.open, false);
+  }
+  location.hash = '#faq-premium-status';
+  navigate();
+  assert.equal(target.open, true);
+});
