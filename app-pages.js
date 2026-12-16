@@ -16,6 +16,9 @@
     en: { answer: "Answer", contents: "On this page" },
     de: { answer: "Erklärung", contents: "Auf dieser Seite" },
     fr: { answer: "Explication", contents: "Sur cette page" },
+    es: { answer: "Respuesta", contents: "En esta página" },
+    it: { answer: "Risposta", contents: "In questa pagina" },
+    "pt-BR": { answer: "Resposta", contents: "Nesta página" },
   };
   const visualLabels = {
     nl: isHome ? "HomeScreen op iPad" : "Een blik in MigraineMaatje",
