@@ -21,15 +21,16 @@
 <main id="inhoud" class="page">
 <header style="--tone:#24518a"><div class="story">
   <p class="kicker"><a href="/gidsen/#werkplek">Je werkplek</a></p>
-  <h1>Past een ultrawide tussen je speakers?</h1>
+  <h1>Hoeveel breder is een ultrawide?</h1>
   <p class="lead">De maat in inches beschrijft de diagonaal. Twee monitoren met dezelfde diagonaal maar een andere verhouding hebben dus een andere hoogte en breedte.</p>
 </div><div class="art"><img src="/gidsen/beeld/schermmaat.svg" alt="" fetchpriority="high"></div></header>
 <section class="box" hidden data-calculator="size">
-  <h2>Bereken het beeldoppervlak</h2>
-  <div class="fields">
-    <label>Diagonaal in inch<input type="number" inputmode="decimal" required min="1" max="1000" step="0.01" value="34"></label>
-    <label>Beeldverhouding<select><option value="0">21 : 9</option><option value="1">16 : 9</option><option value="2">16 : 10</option><option value="3">32 : 9</option><option value="4">4 : 3</option></select></label>
-  </div>
+  <h2>Vergelijk twee schermen op schaal</h2>
+  <div class="fields"><label>A · Diagonaal in inch<input type="number" inputmode="decimal" required min="1" max="1000" step="0.01" value="27"></label>
+<label>A · Beeldverhouding<select><option value="0">21 : 9</option><option value="1" selected>16 : 9</option><option value="2">16 : 10</option><option value="3">32 : 9</option><option value="4">4 : 3</option></select></label><label>B · Diagonaal in inch<input type="number" inputmode="decimal" required min="1" max="1000" step="0.01" value="34"></label>
+<label>B · Beeldverhouding<select><option value="0" selected>21 : 9</option><option value="1">16 : 9</option><option value="2">16 : 10</option><option value="3">32 : 9</option><option value="4">4 : 3</option></select></label></div>
+  <div class="screens"><svg role="img" aria-label="Beide schermen vanaf dezelfde onderrand vergeleken" viewBox="0 0 490 264">
+  <rect fill="#0f7e9250" stroke="#075369" stroke-width="3"/><rect fill="#d978281c" stroke="#b05110" stroke-dasharray="7 3" stroke-width="3"/></svg><p><strong>A</strong> Blauw, doorgetrokken lijn<br><strong>B</strong> Oranje, stippellijn</p></div>
   <output aria-live="polite"></output>
 </section>
 <script src="/gidsen/rekenen.js" defer></script>
@@ -43,6 +44,9 @@
 <p>De berekening is een schatting op basis van je invoer. Je invoer blijft op dit apparaat.</p>
 </aside>
 <div class="next"><a href="/gidsen/#werkplek">← Alle gidsen over je werkplek</a><a href="/gidsen/wifi/">Wifi op je werkplek →</a></div>
+<section class="related"><h2>Ook handig</h2><div class="recs"><a class="rec" href="/gidsen/bureaustoel/"><img loading="lazy" src="/gidsen/beeld/bureaustoel.svg" alt="" width="94" height="62"><span>Welke bureaustoel past bij je? →</span></a>
+<a class="rec" href="/gidsen/racebeeld/"><img loading="lazy" src="/gidsen/beeld/racebeeld.svg" alt="" width="94" height="62"><span>De kijkhoek van je racecockpit →</span></a>
+<a class="rec" href="/gidsen/beeldhoek/"><img loading="lazy" src="/gidsen/beeld/beeldhoek.svg" alt="" width="94" height="62"><span>Je kijkhoek in graden →</span></a></div></section>
 </main>
 <footer><a href="/">© de Bruin Studio</a><a href="/gidsen/#redactie">Werkwijze en privacy</a><a href="mailto:info@debruinstudio.nl">Tip de redactie</a></footer>
 </body>

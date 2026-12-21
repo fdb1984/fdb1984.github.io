@@ -1,3 +1,14 @@
+function monitorSize(diagonal,kind){
+  const ratio = [21/9,16/9,16/10,32/9,4/3][kind];
+  const height = diagonal * 2.54 / Math.hypot(1,ratio);
+  return [height * ratio, height];
+}
+function sizeDifference(first,second) {
+  const format = n => Math.abs(n).toLocaleString('nl-NL',{maximumFractionDigits:1});
+  const describe=(n,positive,negative,same)=>Math.abs(n)<.05?same:format(n)+' cm '+(n>0?positive:negative);
+  const [w,h]=first,[newW,newH]=second;
+  return 'Scherm A is '+format(w)+' × '+format(h)+' cm. Scherm B is '+format(newW)+' × '+format(newH)+' cm. Scherm B is '+describe(newW-w,'breder','smaller','even breed')+' en '+describe(newH-h,'hoger','lager','even hoog')+'.';
+}
 const locale = document.documentElement?.lang || 'nl';
 const local = (nl,en,de) => locale==='en'?en:locale==='de'?de:nl;
 const chairs = [["Interstuhl JOYCEis3 JC112",42,53,46,46],["SmartSit Brazil NPR",46,56,38,48],["Euroseats Vigo",47,56,44.5,49.5]];
@@ -92,11 +103,7 @@ function advise(mode, [a,b,c,d]) {
     case 'video': return 'Ongeveer ' + format(a * 8000 / b / 60) + ' minuten bij constante bitrate.';
     case 'archive': return format(a*b*c,2) + ' GB per locatie. Twee kopieën vragen samen ' + format(a*b*c*2,2) + ' GB.';
     case 'hue': return a <= 50 && b <= 12 ? 'Binnen de opgegeven aantallen. Nog ruimte voor ' + (50-a) + ' lampen en ' + (12-b) + ' accessoires.' : 'Boven de opgegeven capaciteit met ' + [a>50 ? (a-50)+' lamp(en)' : '', b>12 ? (b-12)+' accessoire(s)' : ''].filter(Boolean).join(' en ') + '.';
-    case 'size': {
-      const ratio = [21/9,16/9,16/10,32/9,4/3][b];
-      const height = a * 2.54 / Math.hypot(1,ratio);
-      return format(height*ratio) + ' cm breed en ' + format(height) + ' cm hoog, zonder rand.';
-    }
+    case 'size': return sizeDifference(monitorSize(a,b),monitorSize(c,d));
     case 'wifi': return 'Ten opzichte van de kabel meet je op de werkplek ' + format(100*a/c,0) + '% en bij de router ' + format(100*b/c,0) + '%. Een uitkomst boven 100% kan bij wisselende metingen voorkomen.';
   }
 }
@@ -109,6 +116,22 @@ for (const widget of document.querySelectorAll('[data-calculator]')) {
     const values = fields.map(field => Number(field.value));
     const valid = fields.every((field,i) => field.value !== '' && Number.isFinite(values[i]) && field.validity.valid);
     result.textContent = valid ? advise(mode,values) : local('Controleer de gemarkeerde waarden en vul alle velden in.','Please check the highlighted fields.','Bitte überprüfe die markierten Felder.');
+    if(mode==='size'){
+      const preview = widget.querySelector('.screens');
+      preview.hidden = !valid;
+      if(valid){
+        const sizes=[monitorSize(values[0],values[1]),monitorSize(values[2],values[3])];
+        const maxW=Math.max(...sizes.map(s=>s[0])),maxH=Math.max(...sizes.map(s=>s[1]));
+        const scale=Math.min(470/maxW,240/maxH);
+        preview.querySelectorAll('rect').forEach((el,i)=>{
+          const [w,h]=sizes[i];
+          el.setAttribute('x',245-w*scale/2);
+          el.setAttribute('y',252-h*scale);
+          el.setAttribute('width',w*scale);
+          el.setAttribute('height',h*scale);
+        });
+      }
+    }
     if (mode==='chair') {
       const matches = valid ? matchingChairs(...values) : [];
       document.querySelectorAll('[data-match]').forEach((el,i)=>{
@@ -136,6 +159,39 @@ for (const widget of document.querySelectorAll('[data-calculator]')) {
         }
       }
     }
+  }
+  if (mode==='planner'||mode==='size') {
+    // Only the explicit copy action shares a fragment, never a request parameter.
+    const from = location.hash.slice(1).split(',');
+    if(from.length === fields.length+1 && from.shift()===mode &&
+      from.every((v,i)=>{
+        if(!/^\d{1,4}(?:\.\d{1,2})?$/.test(v)) return false;
+        const clone=fields[i].cloneNode(true);
+        clone.value=v;
+        return clone.value!=='' && clone.validity.valid;
+      })) fields.forEach((f,i)=>{f.value=from[i]});
+    const save=document.createElement('button');
+    save.type='button';
+    save.className='copylink';
+    save.textContent=local('Kopieer link met deze maten','Copy link with these dimensions','Link mit diesen Maßen kopieren');
+    const note=document.createElement('span');
+    note.setAttribute('role','status');
+    note.className='copied';
+    widget.append(save,note);
+    widget.addEventListener('input',()=>{note.replaceChildren()});
+    save.addEventListener('click',async()=>{
+      if(!fields.every(field=>field.reportValidity())) return;
+      const link=location.origin+location.pathname+'#'+[mode,...fields.map(f=>f.value)].join(',');
+      try {
+        await navigator.clipboard.writeText(link);
+        note.textContent=local('Link gekopieerd','Link copied','Link kopiert');
+      } catch {
+        const a=document.createElement('a');
+        a.href=link;
+        a.textContent=local('Kopieer deze link','Copy this link','Diesen Link kopieren');
+        note.replaceChildren(a);
+      }
+    });
   }
   widget.addEventListener('input',update);
   widget.addEventListener('change',update);
