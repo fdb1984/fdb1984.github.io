@@ -1,0 +1,57 @@
+name: Check published app and guide isolation
+on:
+  push:
+    branches: [codex/check-published-app-boundary]
+permissions: {}
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Verify the public websites over HTTPS
+        shell: python
+        run: |
+          import re, urllib.request, urllib.error, urllib.parse
+          from xml.etree import ElementTree
+          root = 'https://debruinstudio.nl/'
+          separate = 'https://gidsen.debruinstudio.nl/'
+          problems = []
+          def check(url, kind):
+              try:
+                  try:
+                      with urllib.request.urlopen(url,timeout=10) as res:
+                          status, final = res.status, res.url
+                          body = res.read(2000000).decode('utf-8','replace')
+                          via = res.headers.get('Server','')[:30]
+                  except urllib.error.HTTPError as ex:
+                      status, final, body, via = ex.code, ex.url, '', ''
+                  host = urllib.parse.urlsplit(final).hostname
+                  print(url, status, host, via)
+                  if kind == 'retired':
+                      assert status in (404,410) or (status == 200 and host=='gidsen.debruinstudio.nl')
+                      return
+                  assert status == 200
+                  if kind == 'preview':
+                      print('Independent publication', 'Past het?' in body)
+                      return
+                  app = kind.startswith('app')
+                  assert host in (['debruinstudio.nl','www.debruinstudio.nl'] if app else ['gidsen.debruinstudio.nl'])
+                  if kind.endswith('map'):
+                      links=[n.text for n in ElementTree.fromstring(body).findall('{*}url/{*}loc')]
+                      print('Sitemap count',len(links))
+                      assert all(u.startswith(root if app else separate) for u in links)
+                      assert len(links)==(78 if app else 33)
+                  if app:
+                      assert not re.search(r'/gidsen/|gidsen\.debruinstudio\.nl|debruinstudio-gidsen\.pages\.dev|/homescreen/ipad-houder|qrnamlyu', body, re.I)
+                  elif kind=='guide':
+                      assert 'Past het?' in body and '/homescreen/' not in body and '/droneatlas/' not in body
+              except Exception as e:
+                  print(url,'check failed',type(e).__name__, str(e)[:90])
+                  problems.append(url)
+          for suffix in ['', 'homescreen/', 'en/', 'de/', 'fr/', 'sitemap.xml','gidsen/','homescreen/ipad-houder/']:
+              check(root+suffix, 'retired' if suffix in ('gidsen/','homescreen/ipad-houder/') else 'appmap' if suffix=='sitemap.xml' else 'app')
+          check('https://www.debruinstudio.nl/', 'app')
+          check(separate,'guide')
+          check(separate+'sitemap.xml','guidemap')
+          check('https://debruinstudio-gidsen.pages.dev/','preview')
+          if problems: raise SystemExit('Failed checks: '+', '.join(problems))
