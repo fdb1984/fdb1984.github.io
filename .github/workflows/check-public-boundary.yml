@@ -15,16 +15,23 @@ jobs:
           from xml.etree import ElementTree
           root = 'https://debruinstudio.nl/'
           separate = 'https://gidsen.debruinstudio.nl/'
+          import socket
+          for host in ['debruinstudio.nl','www.debruinstudio.nl','gidsen.debruinstudio.nl','debruinstudio-gidsen.pages.dev']:
+              try:
+                  print('Public DNS',host,socket.gethostbyname_ex(host))
+              except socket.gaierror as e:
+                  print('DNS error',host,e)
           problems = []
           def check(url, kind):
               try:
                   try:
-                      with urllib.request.urlopen(url,timeout=10) as res:
+                      req = urllib.request.Request(url, headers={'User-Agent':'deBruinStudio-SiteCheck/1.0 (+https://debruinstudio.nl/)', 'Accept':'text/html, application/xml;q=0.9, */*;q=0.5'})
+                      with urllib.request.urlopen(req,timeout=10) as res:
                           status, final = res.status, res.url
                           body = res.read(2000000).decode('utf-8','replace')
                           via = res.headers.get('Server','')[:30]
                   except urllib.error.HTTPError as ex:
-                      status, final, body, via = ex.code, ex.url, '', ''
+                      status, final, body, via = ex.code, ex.url, '', ex.headers.get('Server','')[:30]
                   host = urllib.parse.urlsplit(final).hostname
                   print(url, status, host, via)
                   if kind == 'retired':
