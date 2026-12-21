@@ -1,4 +1,4 @@
-name: Deploy website to GitHub Pages
+name: Check website for Cloudflare Pages
 
 on:
   push:
@@ -7,18 +7,13 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
-  group: pages
+  group: site-check
   cancel-in-progress: false
 
 jobs:
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  check:
     runs-on: ubuntu-latest
     steps:
       - name: Check out website
@@ -27,15 +22,8 @@ jobs:
           fetch-depth: 2
       - name: Check website content
         run: node --test tests/*.test.cjs
-      - name: Configure GitHub Pages
-        uses: actions/configure-pages@v5
-      - name: Upload website
-        uses: actions/upload-pages-artifact@v4
-        with:
-          path: .
-      - name: Publish website
-        id: deployment
-        uses: actions/deploy-pages@v4
+      - name: Build and verify static output
+        run: python3 scripts/build-pages.py
       - name: Notify search engines about changed public pages
         continue-on-error: true
         run: node scripts/notify-search-engines.cjs
