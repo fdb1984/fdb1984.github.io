@@ -21,7 +21,12 @@ jobs:
                   print('Public DNS',host,socket.gethostbyname_ex(host))
               except socket.gaierror as e:
                   print('DNS error',host,e)
+          import subprocess, time
+          if __import__('shutil').which('dig'):
+              for typ in ['NS','MX']:
+                  print(typ,subprocess.getoutput('dig +short '+typ+' debruinstudio.nl'))
           problems = []
+          pages = []
           def check(url, kind):
               try:
                   try:
@@ -48,8 +53,12 @@ jobs:
                       print('Sitemap count',len(links))
                       assert all(u.startswith(root if app else separate) for u in links)
                       assert len(links)==(78 if app else 33)
+                      pages.extend((link, 'app' if app else 'guide-page') for link in links)
                   if app:
                       assert not re.search(r'/gidsen/|gidsen\.debruinstudio\.nl|debruinstudio-gidsen\.pages\.dev|/homescreen/ipad-houder|qrnamlyu', body, re.I)
+                  elif kind=='guide-page':
+                      assert not re.search(r'''(?:href|src)=["'](?:https?://(?:www\.)?debruinstudio\.nl(?:/|["'])|/(?:homescreen|droneatlas|studioremote|migrainemaatje|gidsen)/)''',body,re.I)
+                      assert separate in body
                   elif kind=='guide':
                       assert 'Past het?' in body and '/homescreen/' not in body and '/droneatlas/' not in body
               except Exception as e:
@@ -61,4 +70,8 @@ jobs:
           check(separate,'guide')
           check(separate+'sitemap.xml','guidemap')
           check('https://debruinstudio-gidsen.pages.dev/','preview')
+          for url,kind in pages:
+              check(url,kind)
+              time.sleep(0.13)
+          print('Checked sitemap pages',len(pages),'failures',len(problems))
           if problems: raise SystemExit('Failed checks: '+', '.join(problems))
