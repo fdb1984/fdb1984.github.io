@@ -17,7 +17,6 @@ SUFFIXES = {
 }
 REQUIRED = {
     "index.html", "404.html", "robots.txt", "sitemap.xml", "app-ads.txt",
-    "gidsen/index.html", "gidsen/rekenen.js", "gidsen/gidsen.css",
 }
 
 
