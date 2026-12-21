@@ -1,3 +1,5 @@
+const locale = document.documentElement?.lang || 'nl';
+const local = (nl,en,de) => locale==='en'?en:locale==='de'?de:nl;
 const chairs = [["Interstuhl JOYCEis3 JC112",42,53,46,46],["SmartSit Brazil NPR",46,56,38,48],["Euroseats Vigo",47,56,44.5,49.5]];
 function matchingChairs(height, depth) {
   return chairs.filter(([,a,b,c,d]) => height>=a && height<=b && depth>=c && depth<=d);
@@ -9,15 +11,15 @@ const controls = [
 ];
 function deskFit([platform,width,depth],index) {
   const [,w,d,platforms] = controls[index];
-  if (platform === 2) return 'Controleer eerst ondersteuning voor cloudgaming.';
-  if (!platforms.includes(platform)) return 'Geen Xbox-ondersteuning voor deze uitvoering.';
-  const cm = n => Math.abs(n).toLocaleString('nl-NL',{maximumFractionDigits:1})+' cm';
+  if (platform === 2) return local('Controleer eerst ondersteuning voor cloudgaming.','Check cloud gaming support first.','Prüfe zuerst die Cloud-Gaming-Unterstützung.');
+  if (!platforms.includes(platform)) return local('Geen Xbox-ondersteuning voor deze uitvoering.','This model does not support Xbox.','Diese Version unterstützt die Xbox nicht.');
+  const cm = n => Math.abs(n).toLocaleString(locale,{maximumFractionDigits:1})+' cm';
   const issues = [];
-  if (width<w) issues.push(cm(width-w)+' te smal');
-  if (depth<d) issues.push(cm(depth-d)+' te ondiep');
-  if (issues.length) return issues.join(' en ')+'.';
-  if (width===w || depth===d) return 'Past precies in minstens één richting. Geen speling.';
-  return 'Over in de breedte '+cm(width-w)+', in de diepte '+cm(depth-d)+'.';
+  if (width<w) issues.push(cm(width-w)+local(' te smal',' too narrow',' zu schmal'));
+  if (depth<d) issues.push(cm(depth-d)+local(' te ondiep',' too shallow',' zu wenig Tiefe'));
+  if (issues.length) return issues.join(local(' en ',' and ',' und '))+'.';
+  if (width===w || depth===d) return local('Past precies in minstens één richting. Geen speling.','Exact fit on at least one side. No clearance.','Exakte Passform in mindestens einer Richtung. Kein Spielraum.');
+  return local('Over in de breedte ','Spare width ','Freie Breite ')+cm(width-w)+local(', in de diepte ',', spare depth ',', freie Tiefe ')+cm(depth-d)+'.';
 }
 function advise(mode, [a,b,c,d]) {
   const format = (n, digits = 1) => n.toLocaleString('nl-NL', {maximumFractionDigits:digits});
@@ -31,9 +33,9 @@ function advise(mode, [a,b,c,d]) {
       return gap>0 ? format(gap)+' cm ruimte boven de armleuning. Controleer ook de breedte.' : gap===0 ? 'Precies even hoog. Er is geen speling.' : 'De armleuning is '+format(-gap)+' cm te hoog om eronder te schuiven.';
     }
     case 'planner': {
-      if (a===2) return 'Cloudgaming kan andere invoerapparaten ondersteunen dan een lokale installatie. Koop geen stick op basis van deze maattabel alleen.';
+      if (a===2) return local('Cloudgaming kan andere invoerapparaten ondersteunen dan een lokale installatie. Koop geen stick op basis van deze maattabel alleen.','Streaming support varies. Check your cloud service before choosing a controller.','Die Unterstützung beim Streaming variiert. Prüfe deinen Cloud-Dienst vor dem Kauf.');
       const fit = controls.filter(([,w,d,p])=>p.includes(a) && w<=b && d<=c);
-      return fit.length ? fit.length+(fit.length===1?' uitvoering past':' uitvoeringen passen')+' op papier. Houd extra ruimte vrij voor handen en kabels.' : 'Geen van deze drie past op jouw platform én in deze ruimte. Probeer je huidige controller.';
+      return fit.length ? fit.length+(fit.length===1?local(' uitvoering past',' model fits',' Modell passt'):local(' uitvoeringen passen',' models fit',' Modelle passen'))+local(' op papier. Houd extra ruimte vrij voor handen en kabels.',' on paper. Leave room for your hands and cables.',' rechnerisch. Lass Platz für Hände und Kabel.') : local('Geen van deze drie past op jouw platform én in deze ruimte. Probeer je huidige controller.','No match for your platform and space. Try your existing controller.','Kein passendes Modell für deine Plattform und Fläche. Probiere deinen bisherigen Controller.');
     }
     case 'nas': {
       if ((c===0 && a!==2)||(c===1 && a<3)||(c===2 && a<4)||(c===3 && (a<4||a%2))) return ['Kies twee schijven voor deze spiegel.','Kies minstens drie schijven.','Kies minstens vier schijven.','Kies een even aantal van minimaal vier schijven.'][c];
@@ -106,7 +108,7 @@ for (const widget of document.querySelectorAll('[data-calculator]')) {
   function update() {
     const values = fields.map(field => Number(field.value));
     const valid = fields.every((field,i) => field.value !== '' && Number.isFinite(values[i]) && field.validity.valid);
-    result.textContent = valid ? advise(mode,values) : 'Controleer de gemarkeerde waarden en vul alle velden in.';
+    result.textContent = valid ? advise(mode,values) : local('Controleer de gemarkeerde waarden en vul alle velden in.','Please check the highlighted fields.','Bitte überprüfe die markierten Felder.');
     if (mode==='chair') {
       const matches = valid ? matchingChairs(...values) : [];
       document.querySelectorAll('[data-match]').forEach((el,i)=>{
