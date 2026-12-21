@@ -71,3 +71,9 @@ test('The three desk planners share the measured dimensions and use self-canonic
     assert.ok(ctx.deskFit([0,34.9,20],2).includes({nl:'te smal',en:'too narrow',de:'zu schmal'}[lang]));
   }
 });
+
+test('The monitor overlay compares equal dimensions and different ratios without a sign error',()=>{
+ assert.match(advise('size',[27,1,27,1]),/even breed en even hoog/);
+ assert.match(advise('size',[27,1,34,0]),/breder/);
+ assert.match(advise('size',[34,0,27,1]),/smaller/);
+});
