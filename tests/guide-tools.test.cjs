@@ -53,8 +53,8 @@ test('Every Dutch guide has a crawlable URL, illustration, headings and calculat
    assert.ok(sitemap.includes('<loc>https://debruinstudio.nl'+href+'</loc>'),href);
    assert.ok(html.includes('rel="canonical" href="https://debruinstudio.nl'+href+'"'),href);
    assert.equal((html.match(/<h1>/g)||[]).length,1);
-   const img=html.match(/src="(\/gidsen\/beeld\/[^"]+\.svg)"/)[1];
-   assert.match(read(img),/<svg/);
+   const img=html.match(/src="(\/gidsen\/beeld\/[^"]+\.(?:svg|jpg))"/)[1];
+   if (img.endsWith('.svg')) assert.match(read(img),/<svg/); else assert.ok(fs.statSync(path.join(__dirname,'..',img)).size>5000);
    for(const [,mode] of html.matchAll(/data-calculator="(\w+)"/g)) assert.ok(read('gidsen/rekenen.js').includes("case '"+mode+"'"),mode);
    for (const [,url] of html.matchAll(/href="(\/gidsen\/[^"#]*?\/)"/g)) assert.ok(read(url+'index.html'),url);
  }

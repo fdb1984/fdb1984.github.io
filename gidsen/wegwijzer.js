@@ -1,4 +1,20 @@
 (() => {
+  const quick = document.querySelector('.quickmeasure');
+  if (quick) {
+    const buttons = [...quick.querySelectorAll('button')];
+    const result = quick.querySelector('output');
+    const compare = document.querySelector('.coverstory .cta');
+    buttons.forEach(btn=>btn.addEventListener('click',()=>{
+      const inches=Number(btn.dataset.inches), wide=inches===34;
+      const ratio=wide?21:16;
+      const w=inches*2.54*ratio/Math.hypot(ratio,9);
+      buttons.forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));
+      result.querySelector('strong').textContent=w.toLocaleString('nl-NL',{minimumFractionDigits:1,maximumFractionDigits:1})+' cm breed';
+      result.querySelector('span').textContent='bij '+ratio+':9, zonder schermrand';
+      compare.href=compare.pathname+'#size,'+inches+','+(wide?'0':'1')+','+(wide?'27,1':'34,0');
+    }));
+    quick.hidden=false;
+  }
   const search = document.querySelector('#zoek');
   if (search) {
     const groups = [...document.querySelectorAll('.group')];
@@ -15,6 +31,9 @@
           card.hidden = !terms.every(term=>content.includes(term)) || (filter.checked && !card.dataset.tool);
           if (!card.hidden) visible++;
         }
+        const details=section.querySelector("details");
+        if(details){details.open=!!search.value.trim()||filter.checked;details.hidden=!details.querySelector(".entry:not([hidden])")}
+        for(const extra of section.querySelectorAll(".more,.coverlink"))extra.hidden=!!search.value.trim()||filter.checked;
         count += visible;
         section.hidden = !visible;
         section.querySelector('.amount').textContent = visible;
