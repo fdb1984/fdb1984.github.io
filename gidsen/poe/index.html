@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Is de UniFi Lite 8 PoE groot genoeg? | de Bruin Gidsen</title>
+<meta name="description" content="Tel poorten en vermogen voor een UniFi Lite 8 PoE met camera’s en accesspoints.">
+<link rel="canonical" href="https://debruinstudio.nl/gidsen/poe/">
+<meta property="og:url" content="https://debruinstudio.nl/gidsen/poe/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Is de UniFi Lite 8 PoE groot genoeg?">
+<meta property="og:description" content="Tel poorten en vermogen voor een UniFi Lite 8 PoE met camera’s en accesspoints.">
+<link rel="icon" href="/gidsen/merk.svg">
+<link rel="stylesheet" href="/gidsen/gidsen.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Gidsen","item":"https://debruinstudio.nl/gidsen/"},{"@type":"ListItem","position":2,"name":"Is de UniFi Lite 8 PoE groot genoeg?"}]}</script>
+<script defer src="/gidsen/wegwijzer.js"></script>
+</head>
+<body>
+<a class="skip" href="#inhoud">Naar de inhoud</a>
+<nav aria-label="Hoofdnavigatie"><a class="brand" href="/gidsen/"><svg aria-hidden="true" viewBox="0 0 40 40"><rect width="40" height="40" rx="12" fill="#0b1c2f"/><path fill="#d2fc65" d="M7 25 21 9h11L18 25zm11 7 11-13h4L22 32z"/></svg><span>de Bruin <b>Gidsen</b></span></a><div class="links"><a href="/gidsen/#flightsim">Flight Simulator</a><a href="/gidsen/#werkplek">Werkplek</a><a href="/gidsen/#netwerk">Thuisnetwerk</a><a href="/gidsen/#ontdek">Alle gidsen ↓</a></div></nav>
+<main id="inhoud" class="page">
+<header style="--tone:#155b67"><div class="story"><p class="kicker"><a href="/gidsen/#netwerk">Thuisnetwerk</a></p><h1>Is de UniFi Lite 8 PoE groot genoeg?</h1><p class="lead">De Lite 8 PoE heeft acht netwerkpoorten. Vier daarvan leveren ook stroom. Vul het maximale verbruik in van twee groepen apparaten.</p></div><div class="art"><img src="/gidsen/beeld/poe.svg" alt="" fetchpriority="high"></div></header><section class="box" hidden data-calculator="poe">
+<h2>Controleer poorten en vermogen</h2><div class="fields">
+<label>Aantal camera’s<input type="number" inputmode="decimal" min="0" max="100" step="1" required value="3"></label>
+<label>Watt per camera<input type="number" inputmode="decimal" min="0.1" max="200" step="0.1" required value="8"></label>
+<label>Aantal accesspoints<input type="number" inputmode="decimal" min="0" max="100" step="1" required value="1"></label>
+<label>Watt per accesspoint<input type="number" inputmode="decimal" min="0.1" max="200" step="0.1" required value="16"></label>
+</div><output aria-live="polite"></output></section>
+<script src="/gidsen/rekenen.js" defer></script><article><section><h2>Waarom acht poorten geen acht camera’s betekent</h2><p>Drie camera’s van 8 W en één accesspoint van 16 W vragen samen 40 W. Het budget van 52 W laat 12 W over. Toch is voor een vierde camera een extra gevoede poort nodig.</p></section>
+<section><h2>Controleer ook de individuele poort</h2><p>De switch levert maximaal 30 W per PoE+ poort. Aan de kant van het apparaat rekenen we met maximaal 25,5 W. Een apparaat dat PoE++ vereist, kun je niet op grond van het totaalvermogen goedkeuren. Controleer bij de fabrikant de vereiste standaard en het maximale verbruik met alle functies aan.</p></section>
+<section><h2>Een grotere switch kiezen</h2><p>Noteer het aantal apparaten dat gelijktijdig stroom nodig heeft. Neem voor een volgende switch zowel het aantal gevoede poorten als het totale PoE-budget mee. Het vermogen op de adapter is daarvoor geen vervanging.</p></section></article><aside aria-label="Over deze gids"><h2>Bronnen en specificaties</h2><ul><li><a href="https://techspecs.ui.com/unifi/switching/usw-lite-8-poe">UniFi · Lite 8 PoE specificaties</a></li><li><a href="https://help.ui.com/hc/en-us/articles/115000263008-PoE-Availability-and-Modes">Ubiquiti · PoE-standaarden</a></li></ul><p>De links zijn onbetaald. Je invoer blijft in je browser.</p></aside><div class="next"><a href="/gidsen/#netwerk">← Thuisnetwerk</a><a href="/gidsen/noodstroom/">Hoe lang werkt je wifi op een accu? →</a></div>
+</main>
+<footer><a href="/">© de Bruin Studio</a><a href="/gidsen/#redactie">Werkwijze en privacy</a><a href="mailto:info@debruinstudio.nl">Tip de redactie</a></footer>
+</body>
+</html>

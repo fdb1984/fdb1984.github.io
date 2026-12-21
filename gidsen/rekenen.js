@@ -1,6 +1,77 @@
+const chairs = [["Interstuhl JOYCEis3 JC112",42,53,46,46],["SmartSit Brazil NPR",46,56,38,48],["Euroseats Vigo",47,56,44.5,49.5]];
+function matchingChairs(height, depth) {
+  return chairs.filter(([,a,b,c,d]) => height>=a && height<=b && depth>=c && depth<=d);
+}
+const controls = [
+  ['TCA Sidestick Airbus Edition',19.5,19.5,[0]],
+  ['TCA Sidestick X Airbus Edition',19.5,19.5,[0,1]],
+  ['T.Flight Hotas One MSFS Edition',35,20,[0,1]]
+];
+function deskFit([platform,width,depth],index) {
+  const [,w,d,platforms] = controls[index];
+  if (platform === 2) return 'Controleer eerst ondersteuning voor cloudgaming.';
+  if (!platforms.includes(platform)) return 'Geen Xbox-ondersteuning voor deze uitvoering.';
+  const cm = n => Math.abs(n).toLocaleString('nl-NL',{maximumFractionDigits:1})+' cm';
+  const issues = [];
+  if (width<w) issues.push(cm(width-w)+' te smal');
+  if (depth<d) issues.push(cm(depth-d)+' te ondiep');
+  if (issues.length) return issues.join(' en ')+'.';
+  if (width===w || depth===d) return 'Past precies in minstens één richting. Geen speling.';
+  return 'Over in de breedte '+cm(width-w)+', in de diepte '+cm(depth-d)+'.';
+}
 function advise(mode, [a,b,c,d]) {
   const format = (n, digits = 1) => n.toLocaleString('nl-NL', {maximumFractionDigits:digits});
   switch (mode) {
+    case 'chair': {
+      const match = matchingChairs(a,b);
+      return match.length ? 'Beide maten vallen binnen het bereik van '+match.map(c=>c[0]).join(' en ')+'.' : 'Geen van deze modellen komt op beide maten overeen. Vraag naar andere uitvoeringen.';
+    }
+    case 'clearance': {
+      const gap = Math.round((a-b)*10)/10;
+      return gap>0 ? format(gap)+' cm ruimte boven de armleuning. Controleer ook de breedte.' : gap===0 ? 'Precies even hoog. Er is geen speling.' : 'De armleuning is '+format(-gap)+' cm te hoog om eronder te schuiven.';
+    }
+    case 'planner': {
+      if (a===2) return 'Cloudgaming kan andere invoerapparaten ondersteunen dan een lokale installatie. Koop geen stick op basis van deze maattabel alleen.';
+      const fit = controls.filter(([,w,d,p])=>p.includes(a) && w<=b && d<=c);
+      return fit.length ? fit.length+(fit.length===1?' uitvoering past':' uitvoeringen passen')+' op papier. Houd extra ruimte vrij voor handen en kabels.' : 'Geen van deze drie past op jouw platform én in deze ruimte. Probeer je huidige controller.';
+    }
+    case 'nas': {
+      if ((c===0 && a!==2)||(c===1 && a<3)||(c===2 && a<4)||(c===3 && (a<4||a%2))) return ['Kies twee schijven voor deze spiegel.','Kies minstens drie schijven.','Kies minstens vier schijven.','Kies een even aantal van minimaal vier schijven.'][c];
+      const usable = [1,a-1,a-2,a/2][c]*b;
+      return format(usable)+' TB voor data van '+format(a*b)+' TB totaal, vóór formattering en systeemruimte.';
+    }
+    case 'poe': {
+      const total = a*b+c*d;
+      const issues = [];
+      if (a+c>4) issues.push('te weinig PoE-poorten');
+      if (total>=52) issues.push('geen ruimte binnen het stroombudget');
+      if (a && b>25.5 || c && d>25.5) issues.push('meer dan 25,5 W aan één apparaat');
+      return (a+c)+' van 4 PoE-poorten, '+format(total)+' W van 52 W. '+(issues.length?'Let op, '+issues.join(' en ')+'.':format(52-total)+' W over. Controleer ook de PoE-standaard en kabelverliezen.');
+    }
+    case 'power': return 'Naar schatting '+format(a*b/100/c,2)+' uur bij '+format(c)+' W. Dat is '+format(a*b/100,2)+' Wh bruikbare energie.';
+    case 'cloud': return 'Eerste upload circa '+format(a*8000/c/3600,2)+' uur. Na één jaar circa '+format(a+12*b,2)+' GB zonder extra versies.';
+    case 'wheel': return ['Op Windows kun je alle drie de genoemde varianten vergelijken. Controleer ook je game.','Kies de MOZA R3 Xbox & PC of de T598 Xbox / PC.','Kijk naar de T598 PlayStation / PC. De Xbox-uitvoering valt af.'][a];
+    case 'race': return format(360/Math.PI*Math.atan(a/(2*c)))+'° horizontaal en '+format(360/Math.PI*Math.atan(b/(2*c)))+'° verticaal.';
+    case 'mat': {
+      const space = Math.min(a,b,c);
+      const gap = Math.round((space-d)*10)/10;
+      return 'Kleinste gemeten kier '+format(space)+' mm. '+(gap>0 ? format(gap)+' mm over bij deze mat. Controleer ook de rest van de draaicirkel.' : gap===0 ? 'Geen speling. Kies een dunnere mat.' : 'Deze mat is '+format(-gap)+' mm te dik.');
+    }
+    case 'box': {
+      const normal = Math.floor(Math.round(a*10)/Math.round(c*10))*Math.floor(Math.round(b*10)/Math.round(d*10));
+      const rotated = Math.floor(Math.round(a*10)/Math.round(d*10))*Math.floor(Math.round(b*10)/Math.round(c*10));
+      return 'Per laag '+normal+' in de gekozen richting en '+rotated+' als je alle bakken een kwartslag draait.'+(!normal&&!rotated?' Kies een kleinere buitenmaat.':'');
+    }
+    case 'card': {
+      const rate = [150,130,100][a];
+      const gb = rate*b*60/8000;
+      const sizes = a===2 ? [64,128,256] : [64,128,256,512];
+      const choose = size => a===2?'Kingston Canvas Go! Plus '+size+' GB V30 A2 microSDXC':'Lexar 1066x '+size+' GB V30 U3 A2 microSDXC';
+      const size = sizes.find(s=>s*.85>=gb);
+      const pair = sizes.find(s=>s*.85>=gb/2);
+      return format(gb,2)+' GB video bij '+rate+' Mbit/s. '+(size?'Met 15% reserve past dit op één '+choose(size)+'.':'Geen enkele kaart uit deze selectie biedt genoeg ruimte met reserve.')+(pair && (!size || pair<size)?' Bij twee even lange sessies kun je ook twee kaarten van elk '+pair+' GB uit die serie gebruiken.':'');
+    }
+    case 'mount': return a===0?'Probeer een tafelvoet met een verzwaarde basis.':a===2?'Controleer een wandhouder met ruimte voor de stekker.':b>=10&&b<=34?'Je plank valt binnen de opgegeven 10–34 mm van de HoverBar Duo. Controleer ook de diepte en rand.':'Je plank valt buiten het bereik van 10–34 mm van de HoverBar Duo.';
     case 'stick':
       if (b === 2) return 'Vergelijk een yoke met gashendels, bijvoorbeeld de VelocityOne Flight. Meet ook de vrije ruimte onder de bureaurand.';
       if (b === 1) return 'Kijk naar de T.Flight Hotas One MSFS Edition met aparte gashendel. Reserveer ruimte aan beide kanten van je toetsenbord.';
@@ -28,14 +99,41 @@ function advise(mode, [a,b,c,d]) {
   }
 }
 
-const widget = document.querySelector('[data-calculator]');
-if (widget) {
+for (const widget of document.querySelectorAll('[data-calculator]')) {
+  const mode = widget.dataset.calculator;
   const fields = [...widget.querySelectorAll('input,select')];
   const result = widget.querySelector('output');
   function update() {
     const values = fields.map(field => Number(field.value));
     const valid = fields.every((field,i) => field.value !== '' && Number.isFinite(values[i]) && field.validity.valid);
-    result.textContent = valid ? advise(widget.dataset.calculator,values) : 'Controleer de gemarkeerde waarden en vul alle velden in.';
+    result.textContent = valid ? advise(mode,values) : 'Controleer de gemarkeerde waarden en vul alle velden in.';
+    if (mode==='chair') {
+      const matches = valid ? matchingChairs(...values) : [];
+      document.querySelectorAll('[data-match]').forEach((el,i)=>{
+        const [,lo,hi,dmin,dmax] = chairs[i];
+        const [h,d] = values;
+        const miss = [h<lo||h>hi?'zithoogte':'',d<dmin||d>dmax?'zitdiepte':''].filter(Boolean);
+        el.textContent = !valid?'':matches.includes(chairs[i])?'Beide maten kloppen':'Buiten bereik op '+miss.join(' en ');
+        el.closest('.model').classList.toggle('fits',valid && !miss.length);
+      });
+    }
+    if (mode==='planner') {
+      const [platform,width,depth] = values;
+      document.querySelectorAll('[data-fit]').forEach((el,i)=>{
+        el.textContent = valid ? deskFit(values,i) : '';
+        const [,w,d,platforms] = controls[i];
+        el.closest('.model').classList.toggle('fits',valid && platforms.includes(platform) && w<=width && d<=depth);
+      });
+      const diagram = widget.querySelector('.plan');
+      diagram.hidden = !valid;
+      if (valid) {
+        const scale = Math.min(290/Math.max(35,width),134/Math.max(20,depth));
+        for (const [i,el] of [...diagram.querySelectorAll('rect')].entries()) {
+          el.setAttribute('width',(i===0?width:i===1?35:19.5)*scale);
+          el.setAttribute('height',(i===0?depth:i===1?20:19.5)*scale);
+        }
+      }
+    }
   }
   widget.addEventListener('input',update);
   widget.addEventListener('change',update);
